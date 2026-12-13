@@ -1,38 +1,37 @@
-﻿# <img src="assets/kerb.svg" width="38" alt=""> Yash Maheshwari
+# Yash Maheshwari’s race weekend
 
-I’m building **[Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)**, a desktop workspace for running coding agents. I work on agent infrastructure, retrieval systems, and the backend services that connect them. Outside engineering, I follow Formula 1 and MotoGP.
+<img src="assets/race-weekend.jpg" width="100%" alt="A Formula 1 car and a MotoGP rider follow the same red-and-white kerb in a vintage race programme illustration.">
+
+I’m Yash. I follow Formula 1 and MotoGP, and I build tools for people who run coding agents. This is my race programme: the work on my pit wall, three projects from my garage, and the engineering experience behind them.
 
 [Portfolio](https://yashmaheshwari.is-a.dev) · [LinkedIn](https://linkedin.com/in/yash-maheshwari-3b891a307) · [X](https://x.com/YashMah11) · [Email](mailto:yashmaheshwari8983@gmail.com)
 
-## The Orchestrator workbench
+## Pit wall · Orchestrator
 
-<a href="https://github.com/OrchestratorInc/agent-orchestrator"><img src="assets/orchestrator-board.jpg" width="100%" alt="Orchestrator board showing seven tasks across Working, Needs you, In review, and Ready to merge"></a>
+On a race weekend, the pit wall is where the team decides what needs attention. I’m building [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) around a similar question: when several coding agents are working, which one needs me next?
 
-Each task gets its own agent and Git worktree. I can see which worker needs an answer, which pull request has failing checks, and which change is ready to merge. CI failures and review comments go back to the agent that owns the change.
+<a href="https://github.com/OrchestratorInc/agent-orchestrator"><img src="assets/orchestrator-board.jpg" width="100%" alt="Orchestrator board with coding sessions grouped by Working, Needs you, In review, and Ready to merge"></a>
 
-[Explore Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) · [View original board image](https://raw.githubusercontent.com/OrchestratorInc/agent-orchestrator/main/docs/assets/readme/site/board.jpg)
+Each task gets its own agent and Git worktree. One session can be waiting for input while another has a change ready to merge. Failed CI checks and review comments go back to the agent handling that branch.
 
-## Selected projects
+## Race programme · From the garage
 
-### [Gatewise](https://github.com/ApexYash11/Gatewise) · Pull-request decisions
+### 01 / [Gatewise](https://github.com/ApexYash11/Gatewise)
+**What made the agent choose that action?** Gatewise evaluates pull requests using versioned questions and typed decision models. Its dashboard lets a reviewer follow the answers behind a proposed action.
 
-Gatewise reads pull-request context and sends versioned questions to a typed decision model. Its dashboard shows the answers behind each decision, so a reviewer can inspect how the system arrived at a proposed action.
+Python · FastAPI · Pydantic · SQLAlchemy
 
-**Built with** Python, FastAPI, Pydantic, and SQLAlchemy.
+### 02 / [Jasper Finance](https://github.com/ApexYash11/jasper)
+**How did a research question become a report?** Jasper plans the research in the terminal, calls tools to gather evidence, and saves the result. A session can be reopened and exported to PDF or HTML.
 
-### [Jasper Finance](https://github.com/ApexYash11/jasper) · Financial research
+Python · LangGraph · FastAPI · Docker
 
-Jasper turns a question in the terminal into a research plan, calls tools to gather evidence, and saves the resulting report. You can reopen a research session and export the report as PDF or HTML.
+### 03 / [ClaimWise](https://github.com/ApexYash11/Claimwise)
+**Where does the policy answer this question?** ClaimWise analyzes insurance documents, retrieves relevant passages, and reranks them before extracting an answer.
 
-**Built with** Python, LangGraph, FastAPI, and Docker.
+Python · FastAPI · PostgreSQL · Next.js
 
-### [ClaimWise](https://github.com/ApexYash11/Claimwise) · Insurance document analysis
-
-ClaimWise breaks down insurance policies and lets people ask questions about the documents they upload. It retrieves and reranks relevant passages before extracting an answer.
-
-**Built with** Python, FastAPI, PostgreSQL, and Next.js.
-
-## Experience
+## Paddock notes · Engineering experience
 
 **WSP · AI Intern**  
 July 2026 – present · Bengaluru  
@@ -52,7 +51,7 @@ Built forecasting systems with SARIMAX and scikit-learn and served predictions t
 
 My open-source work includes [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), NVIDIA, and [Cognee](https://github.com/ApexYash11/cognee).
 
-## GitHub activity
+## Telemetry · GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg">
