@@ -1,7 +1,5 @@
 # Yash Maheshwari’s race weekend
 
-<img src="assets/race-weekend.jpg" width="100%" alt="A Formula 1 car and a MotoGP rider follow the same red-and-white kerb in a vintage race programme illustration.">
-
 I’m Yash. I follow Formula 1 and MotoGP, and I build tools for people who run coding agents. This is my race programme: the work on my pit wall, three projects from my garage, and the engineering experience behind them.
 
 [Portfolio](https://yashmaheshwari.is-a.dev) · [LinkedIn](https://linkedin.com/in/yash-maheshwari-3b891a307) · [X](https://x.com/YashMah11) · [Email](mailto:yashmaheshwari8983@gmail.com)
@@ -50,11 +48,3 @@ Built forecasting systems with SARIMAX and scikit-learn and served predictions t
 **Manipal University Jaipur** · B.Tech in Computer Science and Engineering (Data Science), class of 2027.
 
 My open-source work includes [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), NVIDIA, and [Cognee](https://github.com/ApexYash11/cognee).
-
-## Telemetry · GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/light_mode.svg">
-  <img src="assets/light_mode.svg" width="100%" alt="Yash Maheshwari’s developer profile and GitHub activity">
-</picture>
