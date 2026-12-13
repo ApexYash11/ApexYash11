@@ -1,4 +1,4 @@
-﻿# Yash Maheshwari
+# Yash Maheshwari
 
 I build tools for people working with AI agents. The part that interests me is what happens after you hand an agent a task. How do you see where it got stuck, check the evidence behind its answer, or send a change back to the right place?
 
@@ -12,12 +12,7 @@ Orchestrator is a desktop workspace for running several coding agents on the sam
 
 The interesting part is the feedback loop. If a test fails or a reviewer requests a change, that feedback goes back to the agent responsible for the branch. I can follow the fix in the same session instead of reconstructing the task from a CI log, a review thread, and a terminal.
 
-<details>
-<summary>See the workbench with seven tasks in flight</summary>
-
 [![Orchestrator sessions grouped by Working, Needs you, In review, and Ready to merge](assets/orchestrator-board.jpg)](https://github.com/OrchestratorInc/agent-orchestrator)
-
-</details>
 
 ## Selected projects
 
@@ -25,17 +20,23 @@ The interesting part is the feedback loop. If a test fails or a reviewer request
 
 Gatewise takes the context of a pull request and asks a model a set of versioned questions. The model returns typed answers, and application policy uses them to plan an engineering action. In the dashboard, a reviewer can open a decision and see which questions were asked, in what order, and how the model answered each one.
 
+![Gatewise dashboard showing the decision path from pull-request context through risk and proposed actions](assets/gatewise-decision.webp)
+
 **Under the hood:** Python, FastAPI, Pydantic, SQLAlchemy.
 
 ### [Jasper Finance](https://github.com/ApexYash11/jasper) · Financial research from the terminal
 
 A financial question can take several research steps to answer. Jasper turns the question into a plan, calls tools to gather evidence, and brings the results together in a report. Reports persist across sessions, so you can come back to an earlier result and export it as PDF or HTML. There’s also a Python API for running the same workflow from a notebook.
 
+![Jasper terminal showing a research plan and financial report for a question about Amazon](assets/jasper-session.webp)
+
 **Under the hood:** Python, LangGraph, FastAPI, Docker.
 
 ### [ClaimWise](https://github.com/ApexYash11/Claimwise) · Asking questions of an insurance policy
 
 ClaimWise lets someone upload a policy and ask about its contents. It embeds the document, retrieves passages relevant to the question, then reranks the candidates before extracting an answer. Alongside document chat, its policy analysis provides a breakdown of the document and a claim-readiness score.
+
+![ClaimWise workflow diagram showing how a policy and a question lead to retrieved passages, ranked matches, and an extracted answer](assets/claimwise-workflow.svg)
 
 **Under the hood:** Python, FastAPI, PostgreSQL, Next.js.
 
