@@ -1,102 +1,54 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/light_mode.svg">
-  <img alt="Yash Maheshwari live developer profile" src="assets/dark_mode.svg">
-</picture>
+# Yash Maheshwari
 
-<p align="center">
-  <a href="https://yashmaheshwari.is-a.dev">portfolio</a> ·
-  <a href="https://linkedin.com/in/yash-maheshwari-3b891a307">linkedin</a> ·
-  <a href="https://x.com/YashMah11">x</a> ·
-  <a href="mailto:yashmaheshwari8983@gmail.com">email</a>
-</p>
+I build tools for people working with AI agents. The part that interests me is what happens after you hand an agent a task. How do you see where it got stuck, check the evidence behind its answer, or send a change back to the right place?
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/ApexYash11?style=flat-square&logo=github&logoColor=white&label=followers" />
-  <img src="https://img.shields.io/github/stars/ApexYash11?affiliations=OWNER&style=flat-square&logo=github&label=stars" />
-</p>
+I study computer science at Manipal University Jaipur. Away from the keyboard, I follow Formula 1 and MotoGP.
 
----
+[Portfolio](https://yashmaheshwari.is-a.dev) · [LinkedIn](https://linkedin.com/in/yash-maheshwari-3b891a307) · [X](https://x.com/YashMah11) · [Email](mailto:yashmaheshwari8983@gmail.com)
 
-### $ whoami
+## What I’m building · [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
 
-B.Tech CSE (Data Science) '27 @ Manipal University Jaipur — building systems that can **reason, retrieve, plan and execute**.
+Orchestrator is a desktop workspace for running several coding agents on the same project. Each task gets a branch and an isolated Git worktree. I can open one board and see which agent is working, which needs an answer, and which pull request is ready to merge.
 
-- **now →** building **Orchestrator Inc** (agent orchestration) + AI Intern @ **WSP**
-- **focus →** agentic AI · LLM infra · RAG · distributed systems
-- **previously →** backend @ Orydle · forecasting @ DevX
+The interesting part is the feedback loop. If a test fails or a reviewer requests a change, that feedback goes back to the agent responsible for the branch. I can follow the fix in the same session instead of reconstructing the task from a CI log, a review thread, and a terminal.
 
----
+## Selected projects
 
-### $ ls selected-builds/
+![An illustrated pit garage with a Formula 1 car and a MotoGP bike. On the bench are a strategy board, an inspection gate, a research notebook, and a magnifying glass over policy documents.](assets/pit-garage.jpg)
 
-#### [Gatewise](https://github.com/ApexYash11/Gatewise) — decision infrastructure for autonomous SWE
+*On the bench, left to right: Orchestrator directs the work, Gatewise checks a decision, Jasper Finance follows the numbers, and ClaimWise finds the passage.*
 
-> Typed System-1 models make every call — zero heuristic fallbacks, every decision auditable.
+### [Gatewise](https://github.com/ApexYash11/Gatewise) · Tracing a pull-request decision
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
-</p>
+Gatewise takes the context of a pull request and asks a model a set of versioned questions. The model returns typed answers, and application policy uses them to plan an engineering action. In the dashboard, a reviewer can open a decision and see which questions were asked, in what order, and how the model answered each one.
 
-#### [Jasper Finance](https://github.com/ApexYash11/jasper) — autonomous financial research agent
+**Under the hood:** Python, FastAPI, Pydantic, SQLAlchemy.
 
-> Plans, calls tools, checkpoints with a human, and logs everything.
+### [Jasper Finance](https://github.com/ApexYash11/jasper) · Financial research from the terminal
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
+A financial question can take several research steps to answer. Jasper turns the question into a plan, calls tools to gather evidence, and brings the results together in a report. Reports persist across sessions, so you can come back to an earlier result and export it as PDF or HTML. There’s also a Python API for running the same workflow from a notebook.
 
-#### [ClaimWise](https://github.com/ApexYash11/Claimwise) — document & claims intelligence
+**Under the hood:** Python, LangGraph, FastAPI, Docker.
 
-> Ingest → embed → retrieve → rerank → extract — turns messy claim documents into structured answers.
+### [ClaimWise](https://github.com/ApexYash11/Claimwise) · Asking questions of an insurance policy
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-</p>
+ClaimWise lets someone upload a policy and ask about its contents. It embeds the document, retrieves passages relevant to the question, then reranks the candidates before extracting an answer. Alongside document chat, its policy analysis provides a breakdown of the document and a claim-readiness score.
 
----
+**Under the hood:** Python, FastAPI, PostgreSQL, Next.js.
 
-### $ cat experience.log
+## Engineering experience
 
-**AI Intern — WSP** <img src="https://img.shields.io/badge/Jul_2026_-_Present-23F7DD?style=flat-square" />
+**WSP · AI Intern** (July 2026 – present, Bengaluru)  
+I work on backend services and LLM workflows for engineering tools.
 
-> AI-powered engineering solutions, backend services and LLM workflows · Bengaluru
+**Orydle · Software Engineer Intern** (January – April 2026)  
+I built FastAPI and PostgreSQL services for ingesting GitHub repositories and searching code by meaning. I also worked on distributed WebSocket workflows with checkpointing. The work improved throughput by 30% and reduced external LLM costs by 25%.
 
-**Software Engineer Intern — Orydle** <img src="https://img.shields.io/badge/Jan_2026_-_Apr_2026-6366F1?style=flat-square" />
+**DevX · AI/ML Intern** (December 2025 – January 2026)  
+I built forecasting systems with SARIMAX and scikit-learn and served predictions through asynchronous FastAPI pipelines. The work improved prediction accuracy by 70% and reduced preprocessing time by 40%.
 
-> FastAPI/Postgres backend infra · GitHub codebase ingestion + semantic code search · distributed WebSocket workflows with checkpointing
->
-> **+30%** throughput · **−25%** external LLM cost
+## Education and open source
 
-**AI/ML Intern — DevX** <img src="https://img.shields.io/badge/Dec_2025_-_Jan_2026-6366F1?style=flat-square" />
+**Manipal University Jaipur** · B.Tech in Computer Science and Engineering, Data Science specialization · Class of 2027.
 
-> SARIMAX + sklearn forecasting systems · async FastAPI inference pipelines
->
-> **+70%** prediction accuracy · **−40%** preprocessing time
-
----
-
-### $ git log --open-source
-
-Contributing to AI infra & agent tooling — **[Orchestrator Inc](https://github.com/ApexYash11/agent-orchestrator)** · **NVIDIA** · **[Cognee](https://github.com/ApexYash11/cognee)**
-
-<p>
-  <img src="https://img.shields.io/badge/agent--orchestration-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/cognee-0A7D6E?style=flat-square" />
-  <img src="https://img.shields.io/badge/dev--tooling-475569?style=flat-square" />
-</p>
-
----
-
-<p align="center">
-  <i>building systems that don't just generate — they act.</i>
-</p>
+My open-source work includes [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), NVIDIA, and [Cognee](https://github.com/ApexYash11/cognee).
