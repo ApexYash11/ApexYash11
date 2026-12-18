@@ -1,115 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-labelledby="title desc">
-  <title id="title">Selected projects</title>
-  <desc id="desc">Six selected projects presented over a dark orange-red flare: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860" role="img" aria-labelledby="title desc">
+  <title id="title">Projects</title>
+  <desc id="desc">A code-built orange-red scene with a diver-like figure in front of a white-hot flare, followed by six selected project names: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0.92" y2="1">
-      <stop offset="0" stop-color="#0f0606"/>
-      <stop offset="0.52" stop-color="#210907"/>
-      <stop offset="1" stop-color="#090404"/>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#160808"/>
+      <stop offset=".46" stop-color="#3b100d"/>
+      <stop offset="1" stop-color="#0c0505"/>
     </linearGradient>
-    <radialGradient id="flare" cx="50%" cy="28%" r="54%">
-      <stop offset="0" stop-color="#fff8e8" stop-opacity="1"/>
-      <stop offset="0.09" stop-color="#ffdca4" stop-opacity=".98"/>
-      <stop offset="0.25" stop-color="#ff6a1a" stop-opacity=".62"/>
-      <stop offset="0.54" stop-color="#b3241c" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#4a120c" stop-opacity="0"/>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fffdf3"/>
+      <stop offset=".12" stop-color="#fff3cf" stop-opacity=".98"/>
+      <stop offset=".3" stop-color="#ffb24e" stop-opacity=".8"/>
+      <stop offset=".56" stop-color="#ec4d1c" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#8e1d15" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5d160f" stop-opacity="0"/>
-      <stop offset=".42" stop-color="#b3241c" stop-opacity=".82"/>
-      <stop offset=".5" stop-color="#fff3dc" stop-opacity="1"/>
-      <stop offset=".58" stop-color="#b3241c" stop-opacity=".82"/>
-      <stop offset="1" stop-color="#5d160f" stop-opacity="0"/>
+    <radialGradient id="blast" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff2bd" stop-opacity=".98"/>
+      <stop offset=".24" stop-color="#ff9c31" stop-opacity=".92"/>
+      <stop offset=".58" stop-color="#f04c1c" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#6c130f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#280d0b"/>
+      <stop offset=".5" stop-color="#0d0606"/>
+      <stop offset="1" stop-color="#020202"/>
     </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#fff3dc" stop-opacity=".7"/>
-      <stop offset=".35" stop-color="#ff6a1a" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#43100d"/>
+      <stop offset=".5" stop-color="#ff6a1a"/>
+      <stop offset="1" stop-color="#43100d"/>
     </linearGradient>
-    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <pattern id="grain" width="73" height="73" patternUnits="userSpaceOnUse">
-      <circle cx="7" cy="16" r="1.2" fill="#fff3dc" opacity=".18"/>
-      <circle cx="39" cy="9" r=".8" fill="#ff6a1a" opacity=".22"/>
-      <circle cx="61" cy="42" r="1" fill="#fff3dc" opacity=".12"/>
-      <circle cx="24" cy="58" r=".7" fill="#ff6a1a" opacity=".2"/>
-      <circle cx="69" cy="68" r=".9" fill="#fff3dc" opacity=".1"/>
+    <filter id="blur18" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="blur6" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+    <pattern id="embers" width="96" height="82" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="16" r="1.4" fill="#fff3dc" opacity=".38"/>
+      <circle cx="58" cy="31" r=".9" fill="#ffb24e" opacity=".42"/>
+      <circle cx="82" cy="63" r="1.1" fill="#fff3dc" opacity=".25"/>
+      <circle cx="31" cy="69" r=".7" fill="#ff6a1a" opacity=".45"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="820" rx="18" fill="url(#bg)"/>
-  <ellipse cx="600" cy="220" rx="620" ry="310" fill="url(#flare)" opacity=".92"/>
-  <path d="M0 255 C220 220 384 205 600 224 C816 205 980 220 1200 255 L1200 374 C980 315 820 300 600 316 C380 300 220 315 0 374Z" fill="#b3241c" opacity=".28" filter="url(#soft)"/>
-  <path d="M0 286 C260 263 421 252 600 270 C779 252 940 263 1200 286" fill="none" stroke="url(#horizon)" stroke-width="8" opacity=".72" filter="url(#glow)"/>
-  <path d="M600 244 L465 0 L553 244 L600 0 L647 244 L735 0Z" fill="url(#beam)" opacity=".2"/>
+  <rect width="1200" height="860" rx="18" fill="url(#night)"/>
+  <ellipse cx="600" cy="278" rx="520" ry="350" fill="url(#sun)" opacity=".88"/>
+  <path d="M0 305 C205 250 418 244 600 281 C782 244 995 250 1200 305 L1200 440 C981 370 797 360 600 389 C403 360 219 370 0 440Z" fill="#a9271b" opacity=".52" filter="url(#blur18)"/>
+  <path d="M0 338 C230 306 417 300 600 321 C783 300 970 306 1200 338" fill="none" stroke="url(#edge)" stroke-width="11" opacity=".78" filter="url(#blur6)"/>
 
-  <!-- Code-built focal silhouette: a maker standing in the heat of the work. -->
-  <g fill="#110707" stroke="#4f1711" stroke-width="5" stroke-linejoin="round">
-    <circle cx="600" cy="286" r="47"/>
-    <path d="M562 330 Q600 316 638 330 L678 496 Q648 530 600 532 Q552 530 522 496Z"/>
-    <path d="M548 350 L465 420 L404 486 L425 509 L510 459 L567 404Z"/>
-    <path d="M652 350 L735 420 L796 486 L775 509 L690 459 L633 404Z"/>
-    <path d="M560 508 L515 654 L558 661 L600 548 L642 661 L685 654 L640 508Z"/>
-    <path d="M541 417 L659 417 L665 448 L535 448Z" fill="#2b0d0a"/>
-    <path d="M571 329 L600 360 L629 329" fill="none" stroke="#ff6a1a" stroke-width="7" opacity=".72"/>
+  <!-- White-hot flare and the radiating light from the reference frame. -->
+  <circle cx="600" cy="293" r="142" fill="url(#sun)" opacity=".92" filter="url(#blur6)"/>
+  <g fill="#fff3dc" opacity=".4">
+    <path d="M574 293 L305 0 L545 300Z"/>
+    <path d="M626 293 L895 0 L655 300Z"/>
+    <path d="M594 287 L514 0 L585 291Z"/>
+    <path d="M606 287 L686 0 L615 291Z"/>
   </g>
-  <circle cx="600" cy="286" r="67" fill="none" stroke="#ff6a1a" stroke-width="2" opacity=".55"/>
-  <circle cx="600" cy="286" r="87" fill="none" stroke="#fff3dc" stroke-width="1" opacity=".24"/>
+  <circle cx="600" cy="293" r="30" fill="#fffdf3" filter="url(#blur6)"/>
 
-  <!-- sparks -->
-  <g fill="#fff3dc" filter="url(#glow)">
-    <circle cx="246" cy="308" r="3"/><circle cx="306" cy="390" r="2"/><circle cx="364" cy="342" r="2"/>
-    <circle cx="934" cy="322" r="3"/><circle cx="870" cy="390" r="2"/><circle cx="1003" cy="366" r="2"/>
-    <circle cx="480" cy="282" r="2"/><circle cx="719" cy="286" r="2"/>
-  </g>
-  <g stroke="#ff6a1a" stroke-width="3" stroke-linecap="round" opacity=".8">
-    <path d="M270 338l-28 18M329 412l-18 24M387 302l-5-31M913 350l28 20M859 418l18 26M988 310l8-34"/>
+  <!-- Fire, smoke and dust built from gradients and deterministic particles. -->
+  <ellipse cx="855" cy="520" rx="310" ry="240" fill="url(#blast)" opacity=".9" filter="url(#blur18)"/>
+  <path d="M694 610 C754 498 773 431 842 457 C885 355 953 449 935 514 C1020 470 1095 542 1060 623 C1124 619 1148 684 1069 715 L748 715Z" fill="#ff7a20" opacity=".55" filter="url(#blur6)"/>
+  <path d="M690 648 C770 571 808 528 873 556 C933 480 987 553 979 610 C1044 576 1096 624 1062 692 L737 716Z" fill="#ffcf70" opacity=".36"/>
+  <rect width="1200" height="720" fill="url(#embers)" opacity=".72"/>
+  <g fill="#fff3dc" opacity=".88" filter="url(#blur6)">
+    <circle cx="185" cy="395" r="3"/><circle cx="242" cy="472" r="2"/><circle cx="304" cy="346" r="2"/>
+    <circle cx="927" cy="380" r="3"/><circle cx="1012" cy="435" r="2"/><circle cx="1083" cy="350" r="2"/>
+    <circle cx="378" cy="430" r="2"/><circle cx="817" cy="351" r="2"/>
   </g>
 
-  <rect width="1200" height="820" rx="18" fill="url(#grain)" opacity=".62"/>
-  <rect x="44" y="38" width="1112" height="744" rx="12" fill="none" stroke="#ff6a1a" stroke-opacity=".22"/>
+  <!-- A code-built diver silhouette, centered like the supplied reference. -->
+  <g fill="url(#suit)" stroke="#561912" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M561 390 Q600 358 639 390 L673 530 Q649 586 600 597 Q551 586 527 530Z"/>
+    <path d="M555 407 Q495 420 432 482 L300 565 Q276 582 295 607 L321 635 Q340 650 359 631 L491 543 L559 493Z"/>
+    <path d="M645 407 Q705 420 768 482 L900 565 Q924 582 905 607 L879 635 Q860 650 841 631 L709 543 L641 493Z"/>
+    <path d="M558 567 L506 765 L572 778 L600 655 L628 778 L694 765 L642 567Z"/>
+    <circle cx="600" cy="330" r="58"/>
+  </g>
+  <g fill="none" stroke="#e75b21" stroke-linecap="round">
+    <path d="M554 390 Q600 438 646 390" stroke-width="11" opacity=".72"/>
+    <path d="M536 515 Q600 544 664 515" stroke-width="10" opacity=".58"/>
+    <path d="M518 566 Q600 595 682 566" stroke-width="13" opacity=".76"/>
+    <path d="M517 584 L490 698 M683 584 L710 698" stroke-width="10" opacity=".44"/>
+  </g>
+  <g fill="#0a0505" stroke="#8f2b18" stroke-width="5">
+    <circle cx="600" cy="330" r="72" fill="none" opacity=".7"/>
+    <path d="M565 320 Q600 296 635 320 L633 349 Q600 365 567 349Z"/>
+    <path d="M476 474 L529 447 L542 481 L494 511Z"/>
+    <path d="M724 474 L671 447 L658 481 L706 511Z"/>
+    <rect x="518" y="536" width="164" height="42" rx="8"/>
+    <rect x="532" y="544" width="27" height="27" rx="4" fill="#b84b20"/>
+    <rect x="641" y="544" width="27" height="27" rx="4" fill="#b84b20"/>
+  </g>
 
+  <rect x="46" y="40" width="1108" height="774" rx="14" fill="none" stroke="#ff6a1a" stroke-opacity=".24"/>
   <g font-family="'Helvetica Neue', Arial, sans-serif">
-    <text x="74" y="92" fill="#ffb27a" font-size="16" font-weight="700" letter-spacing="4">SELECTED BUILDS / 06</text>
-    <text x="74" y="168" fill="#fff3dc" font-family="Impact, 'Arial Narrow', sans-serif" font-size="92" letter-spacing="3">PROJECTS</text>
-    <text x="78" y="198" fill="#d7a689" font-size="16" letter-spacing="1">AI systems, agents, and the backends underneath them.</text>
+    <text x="72" y="106" fill="#fff3dc" font-family="Impact, 'Arial Narrow', sans-serif" font-size="96" letter-spacing="3">PROJECTS</text>
+    <text x="78" y="142" fill="#ffc07b" font-size="23" letter-spacing=".6">AI systems, agents, and the backends underneath them.</text>
 
-    <g transform="translate(74 545)">
-      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".55"/>
-      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">01 / jasper</text>
-      <text y="61" fill="#d7a689" font-size="16">Autonomous financial research agent</text>
-      <text y="84" fill="#d7a689" font-size="16">built on LangGraph ? published on PyPI</text>
+    <g fill="#fff3dc" font-size="43" font-weight="800">
+      <text x="78" y="678">jasper</text>
+      <text x="640" y="678">Argus</text>
+      <text x="78" y="750">Claimwise</text>
+      <text x="640" y="750">Parley</text>
+      <text x="78" y="822">StockIQ</text>
+      <text x="640" y="822">Wealthify</text>
     </g>
-    <g transform="translate(634 545)">
-      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".55"/>
-      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">02 / Argus</text>
-      <text y="61" fill="#d7a689" font-size="16">Financial investigation CLI</text>
-    </g>
-
-    <g transform="translate(74 635)">
-      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
-      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">03 / Claimwise</text>
-      <text y="61" fill="#d7a689" font-size="16">RAG-based insurance document assistant</text>
-    </g>
-    <g transform="translate(634 635)">
-      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
-      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">04 / Parley</text>
-      <text y="61" fill="#d7a689" font-size="16">Real-time sales negotiation copilot</text>
-    </g>
-    <g transform="translate(74 725)">
-      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
-      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">05 / StockIQ</text>
-      <text y="61" fill="#d7a689" font-size="16">Probabilistic demand forecasting</text>
-    </g>
-    <g transform="translate(634 725)">
-      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
-      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">06 / Wealthify</text>
-      <text y="61" fill="#d7a689" font-size="16">AI finance manager</text>
+    <g stroke="#ff6a1a" stroke-opacity=".5" stroke-width="2">
+      <path d="M78 646H520 M640 646H1082 M78 718H520 M640 718H1082 M78 790H520 M640 790H1082"/>
     </g>
   </g>
 </svg>
