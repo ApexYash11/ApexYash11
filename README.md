@@ -1,102 +1,65 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/light_mode.svg">
-  <img alt="Yash Maheshwari live developer profile" src="assets/dark_mode.svg">
-</picture>
+<div align="center">
 
-<p align="center">
-  <a href="https://yashmaheshwari.is-a.dev">portfolio</a> ·
-  <a href="https://linkedin.com/in/yash-maheshwari-3b891a307">linkedin</a> ·
-  <a href="https://x.com/YashMah11">x</a> ·
-  <a href="mailto:yashmaheshwari8983@gmail.com">email</a>
-</p>
+<img src="assets/hero.svg" alt="Yash: AI engineer, backend systems, agents" width="100%">
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/ApexYash11?style=flat-square&logo=github&logoColor=white&label=followers" />
-  <img src="https://img.shields.io/github/stars/ApexYash11?affiliations=OWNER&style=flat-square&logo=github&label=stars" />
-</p>
+[![Portfolio](https://img.shields.io/badge/portfolio-yashmaheshwari.is--a.dev-140909?style=for-the-badge&logo=googlechrome&logoColor=ff6a1a)](https://yashmaheshwari.is-a.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-ApexYash11-140909?style=for-the-badge&logo=github&logoColor=ff6a1a)](https://github.com/ApexYash11)
 
----
+</div>
 
-### $ whoami
+<img src="assets/divider.svg" width="100%" alt="">
 
-B.Tech CSE (Data Science) '27 @ Manipal University Jaipur — building systems that can **reason, retrieve, plan and execute**.
+## About
 
-- **now →** building **Orchestrator Inc** (agent orchestration) + AI Intern @ **WSP**
-- **focus →** agentic AI · LLM infra · RAG · distributed systems
-- **previously →** backend @ Orydle · forecasting @ DevX
+Final-year B.Tech CS (Data Science) student at Manipal University Jaipur. I build AI systems and the backends underneath them: async APIs, RAG pipelines, agent orchestration, with a bias toward observability.
 
----
+- **Now:** AI Intern at WSP, Bengaluru (Jul 2026 to present): internal automation, backend services, LLM-based systems
+- **Before:** Software Engineer Intern at Orydle (FastAPI, RAG search, Kubernetes, AWS); AI/ML Intern at DevX AI Labs
+- **Open source:** active in [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator); published packages on PyPI
 
-### $ ls selected-builds/
+<img src="assets/divider.svg" width="100%" alt="">
 
-#### [Gatewise](https://github.com/ApexYash11/Gatewise) — decision infrastructure for autonomous SWE
+## Contributions
 
-> Typed System-1 models make every call — zero heuristic fallbacks, every decision auditable.
+<div align="center">
+<img src="assets/stats.svg" alt="Contribution stats and streak" width="100%">
+</div>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
-</p>
+<img src="assets/divider.svg" width="100%" alt="">
 
-#### [Jasper Finance](https://github.com/ApexYash11/jasper) — autonomous financial research agent
+## Stack
 
-> Plans, calls tools, checkpoints with a human, and logs everything.
+![Python](https://img.shields.io/badge/Python-140909?style=for-the-badge&logo=python&logoColor=ff6a1a)
+![FastAPI](https://img.shields.io/badge/FastAPI-140909?style=for-the-badge&logo=fastapi&logoColor=ff6a1a)
+![LangGraph](https://img.shields.io/badge/LangGraph-140909?style=for-the-badge&logo=langchain&logoColor=ff6a1a)
+![TypeScript](https://img.shields.io/badge/TypeScript-140909?style=for-the-badge&logo=typescript&logoColor=ff6a1a)
+![Next.js](https://img.shields.io/badge/Next.js-140909?style=for-the-badge&logo=nextdotjs&logoColor=ff6a1a)
+![Go](https://img.shields.io/badge/Go-140909?style=for-the-badge&logo=go&logoColor=ff6a1a)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-140909?style=for-the-badge&logo=kubernetes&logoColor=ff6a1a)
+![AWS](https://img.shields.io/badge/AWS-140909?style=for-the-badge&logo=amazonwebservices&logoColor=ff6a1a)
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
+<img src="assets/divider.svg" width="100%" alt="">
 
-#### [ClaimWise](https://github.com/ApexYash11/Claimwise) — document & claims intelligence
+## Projects
 
-> Ingest → embed → retrieve → rerank → extract — turns messy claim documents into structured answers.
+| Project | What it does |
+| --- | --- |
+| [**jasper**](https://github.com/ApexYash11/jasper) | Autonomous financial research agent built on LangGraph, published on PyPI |
+| [**Argus**](https://github.com/ApexYash11/Argus) | Financial investigation CLI |
+| [**Claimwise**](https://github.com/ApexYash11/Claimwise) | RAG-based insurance document assistant |
+| [**Parley**](https://github.com/ApexYash11/Parley) | Real-time sales negotiation copilot |
+| [**StockIQ**](https://github.com/ApexYash11/StockIQ) | Probabilistic demand forecasting |
+| [**Wealthify**](https://github.com/ApexYash11/Wealthifyy) | AI finance manager |
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-</p>
+<img src="assets/divider.svg" width="100%" alt="">
 
----
+## Recently merged
 
-### $ cat experience.log
+Merged into [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) this week (Dec 10 to 17, 2026):
 
-**AI Intern — WSP** <img src="https://img.shields.io/badge/Jul_2026_-_Present-23F7DD?style=flat-square" />
+- `#6468` Doctor: probe the spawn-resolved Codex binary, not the npm PATH shim
+- `#9357` Reviewer: launch workspace reviews in the PR checkout
+- `#11092` System install: resolve managed Windows junctions for ownership
+- `#11384` Session: give spawn fallback termination its own deadline
 
-> AI-powered engineering solutions, backend services and LLM workflows · Bengaluru
-
-**Software Engineer Intern — Orydle** <img src="https://img.shields.io/badge/Jan_2026_-_Apr_2026-6366F1?style=flat-square" />
-
-> FastAPI/Postgres backend infra · GitHub codebase ingestion + semantic code search · distributed WebSocket workflows with checkpointing
->
-> **+30%** throughput · **−25%** external LLM cost
-
-**AI/ML Intern — DevX** <img src="https://img.shields.io/badge/Dec_2025_-_Jan_2026-6366F1?style=flat-square" />
-
-> SARIMAX + sklearn forecasting systems · async FastAPI inference pipelines
->
-> **+70%** prediction accuracy · **−40%** preprocessing time
-
----
-
-### $ git log --open-source
-
-Contributing to AI infra & agent tooling — **[Orchestrator Inc](https://github.com/ApexYash11/agent-orchestrator)** · **NVIDIA** · **[Cognee](https://github.com/ApexYash11/cognee)**
-
-<p>
-  <img src="https://img.shields.io/badge/agent--orchestration-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/cognee-0A7D6E?style=flat-square" />
-  <img src="https://img.shields.io/badge/dev--tooling-475569?style=flat-square" />
-</p>
-
----
-
-<p align="center">
-  <i>building systems that don't just generate — they act.</i>
-</p>
+<sub>The stats card refreshes every 6 hours via GitHub Actions.</sub>
