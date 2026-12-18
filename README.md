@@ -43,7 +43,7 @@ Final-year B.Tech CS (Data Science) student at Manipal University Jaipur. I buil
 ## Projects
 
 <div align="center">
-<img src="assets/projects.svg" alt="Projects: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify" width="100%">
+<img src="assets/projects.svg?v=c4fa6dc" alt="Projects: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify" width="100%">
 </div>
 
 <details>
