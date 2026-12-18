@@ -43,18 +43,18 @@ Final-year B.Tech CS (Data Science) student at Manipal University Jaipur. I buil
 ## Projects
 
 <div align="center">
-<img src="assets/projects.svg?v=c4fa6dc" alt="Projects: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify" width="100%">
+<img src="assets/projects.svg?v=9a83d9" alt="Projects: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify" width="100%">
 </div>
 
 <details>
 <summary>Project index</summary>
 
-- [**jasper**](https://github.com/ApexYash11/jasper) ? Autonomous financial research agent built on LangGraph, published on PyPI
-- [**Argus**](https://github.com/ApexYash11/Argus) ? Financial investigation CLI
-- [**Claimwise**](https://github.com/ApexYash11/Claimwise) ? RAG-based insurance document assistant
-- [**Parley**](https://github.com/ApexYash11/Parley) ? Real-time sales negotiation copilot
-- [**StockIQ**](https://github.com/ApexYash11/StockIQ) ? Probabilistic demand forecasting
-- [**Wealthify**](https://github.com/ApexYash11/Wealthifyy) ? AI finance manager
+- [**jasper**](https://github.com/ApexYash11/jasper) - Autonomous financial research agent built on LangGraph, published on PyPI
+- [**Argus**](https://github.com/ApexYash11/Argus) - Financial investigation CLI
+- [**Claimwise**](https://github.com/ApexYash11/Claimwise) - RAG-based insurance document assistant
+- [**Parley**](https://github.com/ApexYash11/Parley) - Real-time sales negotiation copilot
+- [**StockIQ**](https://github.com/ApexYash11/StockIQ) - Probabilistic demand forecasting
+- [**Wealthify**](https://github.com/ApexYash11/Wealthifyy) - AI finance manager
 
 </details>
 
