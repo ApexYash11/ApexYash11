@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="title desc">
+  <title id="title">Selected projects</title>
+  <desc id="desc">Six selected projects presented over a dark orange-red flare: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.92" y2="1">
+      <stop offset="0" stop-color="#0f0606"/>
+      <stop offset="0.52" stop-color="#210907"/>
+      <stop offset="1" stop-color="#090404"/>
+    </linearGradient>
+    <radialGradient id="flare" cx="50%" cy="28%" r="54%">
+      <stop offset="0" stop-color="#fff8e8" stop-opacity="1"/>
+      <stop offset="0.09" stop-color="#ffdca4" stop-opacity=".98"/>
+      <stop offset="0.25" stop-color="#ff6a1a" stop-opacity=".62"/>
+      <stop offset="0.54" stop-color="#b3241c" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#4a120c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5d160f" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#b3241c" stop-opacity=".82"/>
+      <stop offset=".5" stop-color="#fff3dc" stop-opacity="1"/>
+      <stop offset=".58" stop-color="#b3241c" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#5d160f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3dc" stop-opacity=".7"/>
+      <stop offset=".35" stop-color="#ff6a1a" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grain" width="73" height="73" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="16" r="1.2" fill="#fff3dc" opacity=".18"/>
+      <circle cx="39" cy="9" r=".8" fill="#ff6a1a" opacity=".22"/>
+      <circle cx="61" cy="42" r="1" fill="#fff3dc" opacity=".12"/>
+      <circle cx="24" cy="58" r=".7" fill="#ff6a1a" opacity=".2"/>
+      <circle cx="69" cy="68" r=".9" fill="#fff3dc" opacity=".1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="760" rx="18" fill="url(#bg)"/>
+  <ellipse cx="600" cy="220" rx="620" ry="310" fill="url(#flare)" opacity=".92"/>
+  <path d="M0 255 C220 220 384 205 600 224 C816 205 980 220 1200 255 L1200 374 C980 315 820 300 600 316 C380 300 220 315 0 374Z" fill="#b3241c" opacity=".28" filter="url(#soft)"/>
+  <path d="M0 286 C260 263 421 252 600 270 C779 252 940 263 1200 286" fill="none" stroke="url(#horizon)" stroke-width="8" opacity=".72" filter="url(#glow)"/>
+  <path d="M600 244 L465 0 L553 244 L600 0 L647 244 L735 0Z" fill="url(#beam)" opacity=".2"/>
+
+  <!-- Code-built focal silhouette: a maker standing in the heat of the work. -->
+  <g fill="#110707" stroke="#4f1711" stroke-width="5" stroke-linejoin="round">
+    <circle cx="600" cy="286" r="47"/>
+    <path d="M562 330 Q600 316 638 330 L678 496 Q648 530 600 532 Q552 530 522 496Z"/>
+    <path d="M548 350 L465 420 L404 486 L425 509 L510 459 L567 404Z"/>
+    <path d="M652 350 L735 420 L796 486 L775 509 L690 459 L633 404Z"/>
+    <path d="M560 508 L515 654 L558 661 L600 548 L642 661 L685 654 L640 508Z"/>
+    <path d="M541 417 L659 417 L665 448 L535 448Z" fill="#2b0d0a"/>
+    <path d="M571 329 L600 360 L629 329" fill="none" stroke="#ff6a1a" stroke-width="7" opacity=".72"/>
+  </g>
+  <circle cx="600" cy="286" r="67" fill="none" stroke="#ff6a1a" stroke-width="2" opacity=".55"/>
+  <circle cx="600" cy="286" r="87" fill="none" stroke="#fff3dc" stroke-width="1" opacity=".24"/>
+
+  <!-- sparks -->
+  <g fill="#fff3dc" filter="url(#glow)">
+    <circle cx="246" cy="308" r="3"/><circle cx="306" cy="390" r="2"/><circle cx="364" cy="342" r="2"/>
+    <circle cx="934" cy="322" r="3"/><circle cx="870" cy="390" r="2"/><circle cx="1003" cy="366" r="2"/>
+    <circle cx="480" cy="282" r="2"/><circle cx="719" cy="286" r="2"/>
+  </g>
+  <g stroke="#ff6a1a" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M270 338l-28 18M329 412l-18 24M387 302l-5-31M913 350l28 20M859 418l18 26M988 310l8-34"/>
+  </g>
+
+  <rect width="1200" height="760" rx="18" fill="url(#grain)" opacity=".62"/>
+  <rect x="44" y="38" width="1112" height="684" rx="12" fill="none" stroke="#ff6a1a" stroke-opacity=".22"/>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif">
+    <text x="74" y="92" fill="#ffb27a" font-size="16" font-weight="700" letter-spacing="4">SELECTED BUILDS / 06</text>
+    <text x="74" y="168" fill="#fff3dc" font-family="Impact, 'Arial Narrow', sans-serif" font-size="92" letter-spacing="3">PROJECTS</text>
+    <text x="78" y="198" fill="#d7a689" font-size="16" letter-spacing="1">AI systems, agents, and the backends underneath them.</text>
+
+    <g transform="translate(74 566)">
+      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".55"/>
+      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">01 / jasper</text>
+      <text y="61" fill="#d7a689" font-size="16">Autonomous financial research agent</text>
+      <text y="84" fill="#d7a689" font-size="16">built on LangGraph ? published on PyPI</text>
+    </g>
+    <g transform="translate(634 566)">
+      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".55"/>
+      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">02 / Argus</text>
+      <text y="61" fill="#d7a689" font-size="16">Financial investigation CLI</text>
+    </g>
+
+    <g transform="translate(74 670)">
+      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
+      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">03 / Claimwise</text>
+      <text y="61" fill="#d7a689" font-size="16">RAG-based insurance document assistant</text>
+    </g>
+    <g transform="translate(634 670)">
+      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
+      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">04 / Parley</text>
+      <text y="61" fill="#d7a689" font-size="16">Real-time sales negotiation copilot</text>
+    </g>
+  </g>
+</svg>
