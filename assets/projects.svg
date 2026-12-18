@@ -93,9 +93,7 @@
   <rect x="46" y="40" width="1108" height="774" rx="14" fill="none" stroke="#ff6a1a" stroke-opacity=".24"/>
   <g font-family="'Helvetica Neue', Arial, sans-serif">
     <text x="72" y="106" fill="#fff3dc" font-family="Impact, 'Arial Narrow', sans-serif" font-size="96" letter-spacing="3">PROJECTS</text>
-    <text x="78" y="142" fill="#ffc07b" font-size="23" letter-spacing=".6">AI systems, agents, and the backends underneath them.</text>
-
-    <g fill="#fff3dc" font-size="43" font-weight="800">
+    <g fill="#fff3dc" font-size="56" font-weight="800">
       <text x="78" y="678">jasper</text>
       <text x="640" y="678">Argus</text>
       <text x="78" y="750">Claimwise</text>
