@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-labelledby="title desc">
   <title id="title">Selected projects</title>
   <desc id="desc">Six selected projects presented over a dark orange-red flare: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify.</desc>
   <defs>
@@ -42,7 +42,7 @@
     </pattern>
   </defs>
 
-  <rect width="1200" height="760" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="820" rx="18" fill="url(#bg)"/>
   <ellipse cx="600" cy="220" rx="620" ry="310" fill="url(#flare)" opacity=".92"/>
   <path d="M0 255 C220 220 384 205 600 224 C816 205 980 220 1200 255 L1200 374 C980 315 820 300 600 316 C380 300 220 315 0 374Z" fill="#b3241c" opacity=".28" filter="url(#soft)"/>
   <path d="M0 286 C260 263 421 252 600 270 C779 252 940 263 1200 286" fill="none" stroke="url(#horizon)" stroke-width="8" opacity=".72" filter="url(#glow)"/>
@@ -71,35 +71,45 @@
     <path d="M270 338l-28 18M329 412l-18 24M387 302l-5-31M913 350l28 20M859 418l18 26M988 310l8-34"/>
   </g>
 
-  <rect width="1200" height="760" rx="18" fill="url(#grain)" opacity=".62"/>
-  <rect x="44" y="38" width="1112" height="684" rx="12" fill="none" stroke="#ff6a1a" stroke-opacity=".22"/>
+  <rect width="1200" height="820" rx="18" fill="url(#grain)" opacity=".62"/>
+  <rect x="44" y="38" width="1112" height="744" rx="12" fill="none" stroke="#ff6a1a" stroke-opacity=".22"/>
 
   <g font-family="'Helvetica Neue', Arial, sans-serif">
     <text x="74" y="92" fill="#ffb27a" font-size="16" font-weight="700" letter-spacing="4">SELECTED BUILDS / 06</text>
     <text x="74" y="168" fill="#fff3dc" font-family="Impact, 'Arial Narrow', sans-serif" font-size="92" letter-spacing="3">PROJECTS</text>
     <text x="78" y="198" fill="#d7a689" font-size="16" letter-spacing="1">AI systems, agents, and the backends underneath them.</text>
 
-    <g transform="translate(74 566)">
+    <g transform="translate(74 545)">
       <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".55"/>
       <text y="34" fill="#fff3dc" font-size="27" font-weight="800">01 / jasper</text>
       <text y="61" fill="#d7a689" font-size="16">Autonomous financial research agent</text>
       <text y="84" fill="#d7a689" font-size="16">built on LangGraph ? published on PyPI</text>
     </g>
-    <g transform="translate(634 566)">
+    <g transform="translate(634 545)">
       <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".55"/>
       <text y="34" fill="#fff3dc" font-size="27" font-weight="800">02 / Argus</text>
       <text y="61" fill="#d7a689" font-size="16">Financial investigation CLI</text>
     </g>
 
-    <g transform="translate(74 670)">
+    <g transform="translate(74 635)">
       <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
       <text y="34" fill="#fff3dc" font-size="27" font-weight="800">03 / Claimwise</text>
       <text y="61" fill="#d7a689" font-size="16">RAG-based insurance document assistant</text>
     </g>
-    <g transform="translate(634 670)">
+    <g transform="translate(634 635)">
       <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
       <text y="34" fill="#fff3dc" font-size="27" font-weight="800">04 / Parley</text>
       <text y="61" fill="#d7a689" font-size="16">Real-time sales negotiation copilot</text>
+    </g>
+    <g transform="translate(74 725)">
+      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
+      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">05 / StockIQ</text>
+      <text y="61" fill="#d7a689" font-size="16">Probabilistic demand forecasting</text>
+    </g>
+    <g transform="translate(634 725)">
+      <path d="M0 0H492" stroke="#ff6a1a" stroke-opacity=".32"/>
+      <text y="34" fill="#fff3dc" font-size="27" font-weight="800">06 / Wealthify</text>
+      <text y="61" fill="#d7a689" font-size="16">AI finance manager</text>
     </g>
   </g>
 </svg>
