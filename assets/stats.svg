@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="1,769 contributions in the last year, current streak 22 days, longest 119">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="1,779 contributions in the last year, current streak 23 days, longest 119">
 <defs>
 <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#b3241c"/><stop offset="0.7" stop-color="#ff6a1a"/><stop offset="1" stop-color="#fff3dc"/></linearGradient>
 <filter id="g" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="6"/></filter>
 </defs>
 <rect width="1200" height="500" rx="14" fill="#140909" stroke="#2a1210"/>
-<text x="52" y="176" font-family="Impact, 'Haettenschweiler', 'Anton', 'Arial Narrow', sans-serif" font-size="180" fill="#fff3dc" letter-spacing="2">1,769</text>
+<text x="52" y="176" font-family="Impact, 'Haettenschweiler', 'Anton', 'Arial Narrow', sans-serif" font-size="180" fill="#fff3dc" letter-spacing="2">1,779</text>
 <text x="56" y="228" font-family="'Helvetica Neue', Arial, sans-serif" font-size="25" fill="#c9a98f">contributions in the last year</text>
-<text x="56" y="266" font-family="'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#c9a98f"><tspan font-weight="700" fill="#fff3dc">934</tspan> commits  <tspan font-weight="700" fill="#fff3dc">293</tspan> pull requests  <tspan font-weight="700" fill="#fff3dc">39</tspan> reviews  <tspan font-weight="700" fill="#fff3dc">6</tspan> stars</text>
-<text x="700" y="128" font-family="Impact, 'Haettenschweiler', 'Anton', 'Arial Narrow', sans-serif" font-size="104" fill="#fff3dc">22 days</text>
+<text x="56" y="266" font-family="'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#c9a98f"><tspan font-weight="700" fill="#fff3dc">940</tspan> commits  <tspan font-weight="700" fill="#fff3dc">294</tspan> pull requests  <tspan font-weight="700" fill="#fff3dc">40</tspan> reviews  <tspan font-weight="700" fill="#fff3dc">6</tspan> stars</text>
+<text x="700" y="128" font-family="Impact, 'Haettenschweiler', 'Anton', 'Arial Narrow', sans-serif" font-size="104" fill="#fff3dc">23 days</text>
 <text x="702" y="166" font-family="'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#c9a98f">current streak, longest 119</text>
 <rect x="702" y="190" width="480" height="12" rx="6" fill="#231210"/>
-<rect x="702" y="190" width="0" height="12" rx="6" fill="url(#bar)"><animate attributeName="width" from="0" to="89" dur="1.2s" begin="0.3s" fill="freeze"/></rect>
-<circle cx="791" cy="196" r="9" fill="#ff6a1a" filter="url(#g)" opacity="0"><animate attributeName="opacity" values="0;0.9;0.5;0.9" dur="1.6s" begin="1.4s" repeatCount="indefinite"/></circle>
+<rect x="702" y="190" width="0" height="12" rx="6" fill="url(#bar)"><animate attributeName="width" from="0" to="93" dur="1.2s" begin="0.3s" fill="freeze"/></rect>
+<circle cx="795" cy="196" r="9" fill="#ff6a1a" filter="url(#g)" opacity="0"><animate attributeName="opacity" values="0;0.9;0.5;0.9" dur="1.6s" begin="1.4s" repeatCount="indefinite"/></circle>
 <rect x="42.0" y="298.0" width="17" height="17" rx="3" fill="#5a2a1a" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.00s" fill="freeze"/></rect>
 <rect x="42.0" y="319.5" width="17" height="17" rx="3" fill="#5a2a1a" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.00s" fill="freeze"/></rect>
 <rect x="42.0" y="341.0" width="17" height="17" rx="3" fill="#5a2a1a" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.00s" fill="freeze"/></rect>
@@ -382,7 +382,8 @@
 <rect x="1160.0" y="362.5" width="17" height="17" rx="3" fill="#5a2a1a" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.30s" fill="freeze"/></rect>
 <rect x="1160.0" y="384.0" width="17" height="17" rx="3" fill="#5a2a1a" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.30s" fill="freeze"/></rect>
 <rect x="1160.0" y="405.5" width="17" height="17" rx="3" fill="#5a2a1a" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.30s" fill="freeze"/></rect>
-<text x="56" y="474" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8a6f5e">@ApexYash11, updated 2026-12-18</text>
+<rect x="1160.0" y="427.0" width="17" height="17" rx="3" fill="#5a2a1a" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.30s" fill="freeze"/></rect>
+<text x="56" y="474" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8a6f5e">@ApexYash11, updated 2026-12-19</text>
 <text x="836" y="482" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c9a98f" text-anchor="end">less</text>
 <rect x="900" y="468" width="17" height="17" rx="3" fill="#231210"/><rect x="926" y="468" width="17" height="17" rx="3" fill="#5a2a1a"/><rect x="952" y="468" width="17" height="17" rx="3" fill="#b3241c"/><rect x="978" y="468" width="17" height="17" rx="3" fill="#ff6a1a"/><rect x="1004" y="468" width="17" height="17" rx="3" fill="#fff3dc"/>
 <text x="1040" y="482" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#c9a98f">more</text>
