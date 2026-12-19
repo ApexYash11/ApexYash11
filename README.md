@@ -19,56 +19,43 @@ Final-year B.Tech CS (Data Science) student at Manipal University Jaipur. I buil
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## Contributions
-
-<div align="center">
-<img src="assets/stats.svg" alt="Contribution stats and streak" width="100%">
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="">
-
 ## Stack
 
-![Python](https://img.shields.io/badge/Python-140909?style=for-the-badge&logo=python&logoColor=ff6a1a)
-![FastAPI](https://img.shields.io/badge/FastAPI-140909?style=for-the-badge&logo=fastapi&logoColor=ff6a1a)
-![LangGraph](https://img.shields.io/badge/LangGraph-140909?style=for-the-badge&logo=langchain&logoColor=ff6a1a)
-![TypeScript](https://img.shields.io/badge/TypeScript-140909?style=for-the-badge&logo=typescript&logoColor=ff6a1a)
-![Next.js](https://img.shields.io/badge/Next.js-140909?style=for-the-badge&logo=nextdotjs&logoColor=ff6a1a)
-![Go](https://img.shields.io/badge/Go-140909?style=for-the-badge&logo=go&logoColor=ff6a1a)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-140909?style=for-the-badge&logo=kubernetes&logoColor=ff6a1a)
-![AWS](https://img.shields.io/badge/AWS-140909?style=for-the-badge&logo=amazonwebservices&logoColor=ff6a1a)
+- **Languages** - <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>Go</kbd>
+- **Frameworks** - <kbd>FastAPI</kbd> <kbd>LangGraph</kbd> <kbd>Next.js</kbd>
+- **Infrastructure** - <kbd>Kubernetes</kbd> <kbd>AWS</kbd>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Projects
 
-<div align="center">
-<img src="assets/projects.svg?v=20261219" alt="Projects: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify" width="100%">
-</div>
-
-<details>
-<summary>Project index</summary>
-
-- [**jasper**](https://github.com/ApexYash11/jasper) - Autonomous financial research agent built on LangGraph, published on PyPI
-- [**Argus**](https://github.com/ApexYash11/Argus) - Financial investigation CLI
-- [**Claimwise**](https://github.com/ApexYash11/Claimwise) - RAG-based insurance document assistant
-- [**Parley**](https://github.com/ApexYash11/Parley) - Real-time sales negotiation copilot
-- [**StockIQ**](https://github.com/ApexYash11/StockIQ) - Probabilistic demand forecasting
-- [**Wealthify**](https://github.com/ApexYash11/Wealthifyy) - AI finance manager
-
-</details>
+| Project | About |
+| :--- | :--- |
+| [**jasper**](https://github.com/ApexYash11/jasper) <br> <sub>Python</sub> | Autonomous financial research agent built on LangGraph, published on PyPI |
+| [**Argus**](https://github.com/ApexYash11/Argus) <br> <sub>TypeScript</sub> | Financial investigation CLI |
+| [**Claimwise**](https://github.com/ApexYash11/Claimwise) <br> <sub>JavaScript</sub> | RAG-based insurance document assistant |
+| [**Parley**](https://github.com/ApexYash11/Parley) <br> <sub>Python</sub> | Real-time sales negotiation copilot |
+| [**StockIQ**](https://github.com/ApexYash11/StockIQ) <br> <sub>Python</sub> | Probabilistic demand forecasting |
+| [**Wealthify**](https://github.com/ApexYash11/Wealthifyy) <br> <sub>TypeScript</sub> | AI finance manager |
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Recently merged
 
-Merged into [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) this week (Dec 13 to 18, 2026):
+Into [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), Dec 13 to 19, 2026:
 
-- `#11709` Codex: keep a usage-limit reset across sparse rate-limit updates
-- `#11695` Model catalog: keep ACP effort levels for the selected model
-- `#6468` Doctor: probe the spawn-resolved Codex binary, not the npm PATH shim
-- `#9357` Reviewer: launch workspace reviews in the PR checkout
-- `#11384` Session: give spawn fallback termination its own deadline
-- `#11092` System install: resolve managed Windows junctions for ownership
+| PR | Change |
+| :--- | :--- |
+| [#11906](https://github.com/OrchestratorInc/agent-orchestrator/pull/11906) <br> <sub>Dec 19</sub> | Chat: attach clipboard images in side chat and keep the draft on image insert |
+| [#11709](https://github.com/OrchestratorInc/agent-orchestrator/pull/11709) <br> <sub>Dec 18</sub> | Codex: keep a usage-limit reset across sparse rate-limit updates |
+| [#11695](https://github.com/OrchestratorInc/agent-orchestrator/pull/11695) <br> <sub>Dec 18</sub> | Model catalog: keep ACP effort levels for the selected model |
+| [#6468](https://github.com/OrchestratorInc/agent-orchestrator/pull/6468) <br> <sub>Dec 16</sub> | Doctor: probe the spawn-resolved Codex binary, not the npm PATH shim |
+| [#9357](https://github.com/OrchestratorInc/agent-orchestrator/pull/9357) <br> <sub>Dec 16</sub> | Reviewer: launch workspace reviews in the PR checkout |
+| [#11384](https://github.com/OrchestratorInc/agent-orchestrator/pull/11384) <br> <sub>Dec 14</sub> | Session: give spawn fallback termination its own deadline |
+| [#11092](https://github.com/OrchestratorInc/agent-orchestrator/pull/11092) <br> <sub>Dec 13</sub> | System install: resolve managed Windows junctions for ownership |
 
-<sub>The stats card refreshes every 6 hours via GitHub Actions.</sub>
+## Contributions
+
+<img src="assets/stats.svg" alt="Contribution stats and streak" width="100%">
+
+<sub>Refreshed every 6 hours by GitHub Actions.</sub>
