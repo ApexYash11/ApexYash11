@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Yash: AI engineer, backend systems, agents" width="100%">
+<img src="assets/hero.png" alt="Yash Maheshwari" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/portfolio-yashmaheshwari.is--a.dev-140909?style=for-the-badge&logo=googlechrome&logoColor=ff6a1a)](https://yashmaheshwari.is-a.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-ApexYash11-140909?style=for-the-badge&logo=github&logoColor=ff6a1a)](https://github.com/ApexYash11)
