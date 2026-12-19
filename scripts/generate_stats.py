@@ -70,38 +70,61 @@ def render(s, today):
     cur = s.get("cur") or cur
     days = s["days"][-371:]
     first_dow = (dt.date.fromisoformat(days[0][0]).weekday() + 1) % 7  # Sunday=0
-    cells, pitch, size, x0, y0 = [], 21.5, 17, 42, 298
+    cells, pitch, size, y0 = [], 21.5, 17, 298
+    cols = (len(days) + first_dow + 6) // 7
+    x0 = (1200 - ((cols - 1) * pitch + size)) / 2
     for n, (_, _, lvl) in enumerate(days):
         col, row = (n + first_dow) // 7, (n + first_dow) % 7
         delay = col * 0.025
         cells.append(
-            f'<rect x="{x0 + col * pitch:.1f}" y="{y0 + row * pitch:.1f}" width="{size}" height="{size}" rx="3" '
-            f'fill="{PAL[lvl]}" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" '
+            f'<rect class="heat" x="{x0 + col * pitch:.1f}" y="{y0 + row * pitch:.1f}" width="{size}" height="{size}" rx="3" '
+            f'fill="{PAL[lvl]}"><animate attributeName="opacity" from="0" to="1" dur="0.35s" '
             f'begin="{delay:.2f}s" fill="freeze"/></rect>')
     frac = min(1, cur / best) if best else 0
     bar_w = 480
-    legend = "".join(f'<rect x="{900 + i * 26}" y="468" width="17" height="17" rx="3" fill="{c}"/>' for i, c in enumerate(PAL))
+    legend = "".join(f'<rect class="legend" x="{900 + i * 26}" y="468" width="17" height="17" rx="3" fill="{c}"/>' for i, c in enumerate(PAL))
     f = "Impact, 'Haettenschweiler', 'Anton', 'Arial Narrow', sans-serif"
     b = "'Helvetica Neue', Arial, sans-serif"
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="{s["total"]:,} contributions in the last year, current streak {cur} days, longest {best}">
+    css = f"""
+.cap{{font-family:{b};font-size:25px;fill:#c9a98f}}
+.meta{{font-family:{b};font-size:24px;fill:#b09380}}
+.strong{{font-weight:700;fill:#fff3dc}}
+.streak{{font-family:{f};font-size:104px;fill:#fff3dc}}
+.streak-label{{font-family:{b};font-size:24px;fill:#c9a98f}}
+.foot{{font-family:{b};font-size:17px;fill:#a98a75}}
+.legend-label{{font-family:{b};font-size:17px;fill:#c9a98f}}
+@media (max-width:640px){{
+  .heat,.legend,.legend-label{{display:none}}
+  .cap{{font-size:36px}}
+  .meta{{font-size:26px}}
+  .streak{{font-size:120px}}
+  .streak-label{{font-size:32px}}
+  .foot{{font-size:28px;y:320px}}
+}}
+@media (prefers-reduced-motion:reduce){{.pulse{{display:none}}}}
+"""
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
+<title id="t">{s["total"]:,} contributions, {cur}-day streak</title>
+<desc id="d">Contribution heatmap for @{USER}: {s["total"]:,} contributions in the last year, current streak {cur} days, longest {best} days.</desc>
+<style>{css}</style>
 <defs>
 <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#b3241c"/><stop offset="0.7" stop-color="#ff6a1a"/><stop offset="1" stop-color="#fff3dc"/></linearGradient>
 <filter id="g" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="6"/></filter>
 </defs>
 <rect width="1200" height="500" rx="14" fill="#140909" stroke="#2a1210"/>
 <text x="52" y="176" font-family="{f}" font-size="180" fill="#fff3dc" letter-spacing="2">{s["total"]:,}</text>
-<text x="56" y="228" font-family="{b}" font-size="25" fill="#c9a98f">contributions in the last year</text>
-<text x="56" y="266" font-family="{b}" font-size="24" fill="#c9a98f"><tspan font-weight="700" fill="#fff3dc">{s["commits"]}</tspan> commits  <tspan font-weight="700" fill="#fff3dc">{s["prs"]}</tspan> pull requests  <tspan font-weight="700" fill="#fff3dc">{s["reviews"]}</tspan> reviews  <tspan font-weight="700" fill="#fff3dc">{s["stars"]}</tspan> stars</text>
-<text x="700" y="128" font-family="{f}" font-size="104" fill="#fff3dc">{cur} day{"s" if cur != 1 else ""}</text>
-<text x="702" y="166" font-family="{b}" font-size="24" fill="#c9a98f">current streak, longest {best}</text>
+<text class="cap" x="56" y="228">contributions in the last year</text>
+<text class="meta" x="56" y="266"><tspan class="strong">{s["commits"]}</tspan> commits  <tspan class="strong">{s["prs"]}</tspan> pull requests  <tspan class="strong">{s["reviews"]}</tspan> reviews  <tspan class="strong">{s["stars"]}</tspan> stars</text>
+<text class="streak" x="700" y="128">{cur} day{"s" if cur != 1 else ""}</text>
+<text class="streak-label" x="702" y="166">current streak, longest {best}</text>
 <rect x="702" y="190" width="{bar_w}" height="12" rx="6" fill="#231210"/>
-<rect x="702" y="190" width="0" height="12" rx="6" fill="url(#bar)"><animate attributeName="width" from="0" to="{bar_w * frac:.0f}" dur="1.2s" begin="0.3s" fill="freeze"/></rect>
-<circle cx="{702 + bar_w * frac:.0f}" cy="196" r="9" fill="#ff6a1a" filter="url(#g)" opacity="0"><animate attributeName="opacity" values="0;0.9;0.5;0.9" dur="1.6s" begin="1.4s" repeatCount="indefinite"/></circle>
+<rect x="702" y="190" width="{bar_w * frac:.0f}" height="12" rx="6" fill="url(#bar)"><animate attributeName="width" from="0" to="{bar_w * frac:.0f}" dur="1.2s" begin="0.3s" fill="freeze"/></rect>
+<circle class="pulse" cx="{702 + bar_w * frac:.0f}" cy="196" r="9" fill="#ff6a1a" filter="url(#g)" opacity="0"><animate attributeName="opacity" values="0;0.9;0.5;0.9" dur="1.6s" begin="1.4s" repeatCount="indefinite"/></circle>
 {chr(10).join(cells)}
-<text x="56" y="474" font-family="{b}" font-size="17" fill="#8a6f5e">@{USER}, updated {today}</text>
-<text x="836" y="482" font-family="{b}" font-size="17" fill="#c9a98f" text-anchor="end">less</text>
+<text class="foot" x="56" y="474">@{USER}, updated {today}</text>
+<text class="legend-label" x="836" y="482" text-anchor="end">less</text>
 {legend}
-<text x="1040" y="482" font-family="{b}" font-size="17" fill="#c9a98f">more</text>
+<text class="legend-label" x="1040" y="482">more</text>
 </svg>'''
 
 

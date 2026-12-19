@@ -1,78 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Animated optic blast banner: Yash, AI and backend engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Yash: AI engineer, backend systems, agents</title>
+  <desc id="hero-desc">Dark cinematic banner: a glowing visor fires an optic beam across a deep red-orange scene, with the name YASH and a stack line.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#140909"/><stop offset="0.55" stop-color="#1d0b09"/><stop offset="1" stop-color="#2a0f0a"/>
+      <stop offset="0" stop-color="#0d0504"/>
+      <stop offset=".55" stop-color="#170806"/>
+      <stop offset="1" stop-color="#260b07"/>
     </linearGradient>
+    <radialGradient id="vig" cx=".45" cy=".4" r=".8">
+      <stop offset=".5" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".5"/>
+    </radialGradient>
     <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff3dc"/><stop offset="0.35" stop-color="#ff8a3d"/><stop offset="1" stop-color="#b3241c" stop-opacity="0"/>
+      <stop offset="0" stop-color="#fff4e2"/>
+      <stop offset=".3" stop-color="#ffa14a"/>
+      <stop offset=".7" stop-color="#ff6a1a" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#c22a18" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ray" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff6a1a" stop-opacity="0.55"/><stop offset="1" stop-color="#b3241c" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ff7a2a" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#c22a18" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c261d"/>
+      <stop offset=".45" stop-color="#170a08"/>
+      <stop offset="1" stop-color="#331410"/>
+    </linearGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8ec"/>
+      <stop offset=".6" stop-color="#fff4e2"/>
+      <stop offset="1" stop-color="#f4c9a2"/>
     </linearGradient>
     <radialGradient id="flare">
-      <stop offset="0" stop-color="#fff3dc"/><stop offset="0.3" stop-color="#ff8a3d" stop-opacity="0.8"/><stop offset="1" stop-color="#b3241c" stop-opacity="0"/>
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset=".28" stop-color="#ffc178" stop-opacity=".9"/>
+      <stop offset=".65" stop-color="#ff6a1a" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#c22a18" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="visor" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4a2a24"/><stop offset="0.5" stop-color="#1a0c0a"/><stop offset="1" stop-color="#3a1f1a"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="9"/></filter>
-    <filter id="soft"><feGaussianBlur stdDeviation="2.5"/></filter>
-    <clipPath id="reveal"><rect x="0" y="0" width="0" height="420"><animate attributeName="width" from="0" to="1200" begin="0.5s" dur="1.1s" fill="freeze"/></rect></clipPath>
+    <filter id="blur-lg" x="-40%" y="-200%" width="180%" height="500%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="blur-sm" x="-40%" y="-200%" width="180%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
   </defs>
 
-  <rect width="1200" height="420" fill="url(#bg)"/>
+  <style>
+    .name { font-family: Impact, 'Arial Black', 'Segoe UI Black', 'Helvetica Neue', Arial, sans-serif; font-size: 136px; letter-spacing: 7px; fill: url(#word); }
+    .sub  { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 600; letter-spacing: 7px; fill: #ff7a2a; }
+    .tags { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 18px; letter-spacing: 3px; fill: #d8b49a; }
+    @media (max-width: 640px) {
+      .name { font-size: 176px; letter-spacing: 4px; }
+      .sub  { font-size: 34px; letter-spacing: 3px; }
+      .tags { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { .anim { display: none; } }
+  </style>
 
-  <!-- speed lines -->
-  <g stroke="#ff6a1a" stroke-linecap="round" opacity="0.35">
-    <line x1="0" y1="40" x2="260" y2="40" stroke-width="2"><animate attributeName="x1" values="-260;1200" dur="3.2s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1460" dur="3.2s" repeatCount="indefinite"/></line>
-    <line x1="0" y1="95" x2="180" y2="95" stroke-width="1.5"><animate attributeName="x1" values="-180;1200" dur="2.4s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1380" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></line>
-    <line x1="0" y1="262" x2="300" y2="262" stroke-width="2"><animate attributeName="x1" values="-300;1200" dur="3.8s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1500" dur="3.8s" begin="1.1s" repeatCount="indefinite"/></line>
-    <line x1="0" y1="380" x2="220" y2="380" stroke-width="1.5"><animate attributeName="x1" values="-220;1200" dur="2.9s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1420" dur="2.9s" begin="0.3s" repeatCount="indefinite"/></line>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+
+  <!-- faint speed lines -->
+  <g class="anim" stroke="#ff7a2a" stroke-linecap="round" opacity=".16">
+    <line x1="0" y1="48" x2="240" y2="48" stroke-width="2"><animate attributeName="x1" values="-240;1200" dur="4.2s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1440" dur="4.2s" repeatCount="indefinite"/></line>
+    <line x1="0" y1="96" x2="150" y2="96" stroke-width="1.5"><animate attributeName="x1" values="-150;1200" dur="3.4s" begin=".8s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1350" dur="3.4s" begin=".8s" repeatCount="indefinite"/></line>
+    <line x1="0" y1="330" x2="260" y2="330" stroke-width="2"><animate attributeName="x1" values="-260;1200" dur="4.8s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1460" dur="4.8s" begin="1.4s" repeatCount="indefinite"/></line>
+    <line x1="0" y1="372" x2="170" y2="372" stroke-width="1.5"><animate attributeName="x1" values="-170;1200" dur="3.8s" begin=".4s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1370" dur="3.8s" begin=".4s" repeatCount="indefinite"/></line>
   </g>
 
-  <!-- fan rays from the visor -->
-  <g>
-    <polygon points="330,150 1200,-40 1200,20" fill="url(#ray)"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.6s" repeatCount="indefinite"/></polygon>
-    <polygon points="330,150 1200,70 1200,120" fill="url(#ray)"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.1s" repeatCount="indefinite"/></polygon>
-    <polygon points="330,150 1200,180 1200,235" fill="url(#ray)"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/></polygon>
-    <polygon points="330,150 1200,260 1200,330" fill="url(#ray)"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.4s" repeatCount="indefinite"/></polygon>
+  <!-- soft fan of light behind the beam -->
+  <g class="anim">
+    <polygon points="312,150 1200,10 1200,66" fill="url(#ray)"><animate attributeName="opacity" values=".5;1;.5" dur="3.2s" repeatCount="indefinite"/></polygon>
+    <polygon points="312,150 1200,118 1200,168" fill="url(#ray)"><animate attributeName="opacity" values="1;.55;1" dur="2.6s" repeatCount="indefinite"/></polygon>
+    <polygon points="312,150 1200,214 1200,268" fill="url(#ray)"><animate attributeName="opacity" values=".6;1;.6" dur="3.8s" repeatCount="indefinite"/></polygon>
   </g>
 
-  <!-- beam -->
-  <rect x="330" y="122" width="870" height="56" fill="#ff6a1a" opacity="0.55" filter="url(#glow)"><animate attributeName="opacity" values="0.35;0.7;0.35" dur="1.4s" repeatCount="indefinite"/></rect>
-  <rect x="330" y="143" width="870" height="14" rx="7" fill="url(#beam)">
-    <animate attributeName="height" values="14;22;14" dur="1.4s" repeatCount="indefinite"/>
-    <animate attributeName="y" values="143;139;143" dur="1.4s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="330" y="147" width="870" height="6" rx="3" fill="#fff3dc" opacity="0.95"><animate attributeName="opacity" values="0.8;1;0.8" dur="0.7s" repeatCount="indefinite"/></rect>
+  <!-- optic beam -->
+  <g class="anim">
+    <rect x="312" y="116" width="888" height="68" fill="#ff7a2a" opacity=".3" filter="url(#blur-lg)"><animate attributeName="opacity" values=".2;.38;.2" dur="1.8s" repeatCount="indefinite"/></rect>
+    <rect x="312" y="140" width="888" height="20" fill="url(#beam)"><animate attributeName="height" values="20;26;20" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="140;137;140" dur="1.8s" repeatCount="indefinite"/></rect>
+    <rect x="312" y="146" width="888" height="8" rx="4" fill="#fff4e2" opacity=".95"><animate attributeName="opacity" values=".75;1;.75" dur=".9s" repeatCount="indefinite"/></rect>
+  </g>
 
   <!-- visor -->
   <g>
-    <rect x="90" y="128" width="244" height="44" rx="22" fill="url(#visor)" stroke="#b3241c" stroke-width="3"/>
-    <rect x="108" y="144" width="208" height="12" rx="6" fill="#ff3b1f" filter="url(#soft)"><animate attributeName="opacity" values="0.7;1;0.7" dur="1.4s" repeatCount="indefinite"/></rect>
-    <rect x="108" y="146" width="208" height="8" rx="4" fill="#ff6a1a"/>
-    <rect x="108" y="148" width="208" height="4" rx="2" fill="#fff3dc"><animate attributeName="opacity" values="0.6;1;0.6" dur="1.4s" repeatCount="indefinite"/></rect>
+    <rect x="64" y="124" width="248" height="52" rx="26" fill="url(#lens)" stroke="#5a1c12" stroke-width="3"/>
+    <rect x="86" y="142" width="204" height="16" rx="8" fill="#ff3b1f" filter="url(#glow)" opacity=".85"><animate attributeName="opacity" values=".55;.9;.55" dur="1.8s" repeatCount="indefinite"/></rect>
+    <rect x="86" y="146" width="204" height="9" rx="4.5" fill="#ff8a3d"/>
+    <rect x="90" y="148" width="196" height="4" rx="2" fill="#fff4e2"><animate attributeName="opacity" values=".55;1;.55" dur="1.8s" repeatCount="indefinite"/></rect>
+    <rect x="76" y="130" width="60" height="6" rx="3" fill="#fff4e2" opacity=".18"/>
   </g>
+
   <!-- muzzle flare -->
-  <circle cx="334" cy="150" r="40" fill="url(#flare)"><animate attributeName="r" values="30;62;30" dur="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;1;0.7" dur="1.4s" repeatCount="indefinite"/></circle>
+  <circle cx="314" cy="150" r="44" fill="url(#flare)"><animate attributeName="r" values="36;56;36" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".75;1;.75" dur="1.8s" repeatCount="indefinite"/></circle>
 
-  <!-- embers -->
-  <g fill="#ff8a3d">
-    <circle cx="420" cy="300" r="2.5"><animate attributeName="cy" values="330;60" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="5s" repeatCount="indefinite"/></circle>
-    <circle cx="560" cy="320" r="2"><animate attributeName="cy" values="340;90" dur="6.5s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="6.5s" begin="1s" repeatCount="indefinite"/></circle>
-    <circle cx="700" cy="310" r="3"><animate attributeName="cy" values="340;70" dur="5.5s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="5.5s" begin="2s" repeatCount="indefinite"/></circle>
-    <circle cx="860" cy="330" r="2"><animate attributeName="cy" values="350;100" dur="7s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="7s" begin="0.5s" repeatCount="indefinite"/></circle>
-    <circle cx="1000" cy="305" r="2.5"><animate attributeName="cy" values="335;80" dur="6s" begin="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="6s" begin="3s" repeatCount="indefinite"/></circle>
-    <circle cx="200" cy="260" r="2"><animate attributeName="cy" values="300;120" dur="5s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="5s" begin="1.5s" repeatCount="indefinite"/></circle>
+  <!-- drifting embers -->
+  <g class="anim" fill="#ffa14a">
+    <circle cx="440" cy="300" r="2.5"><animate attributeName="cy" values="330;60" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="320" r="2"><animate attributeName="cy" values="340;90" dur="7.5s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="7.5s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="310" r="2.5"><animate attributeName="cy" values="340;70" dur="6.5s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="6.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="880" cy="330" r="2"><animate attributeName="cy" values="350;100" dur="8s" begin=".6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="8s" begin=".6s" repeatCount="indefinite"/></circle>
+    <circle cx="1030" cy="305" r="2.5"><animate attributeName="cy" values="335;80" dur="7s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="7s" begin="3.2s" repeatCount="indefinite"/></circle>
   </g>
 
-  <!-- title -->
-  <g clip-path="url(#reveal)">
-    <text x="84" y="324" font-family="Impact, 'Haettenschweiler', 'Anton', 'Arial Narrow', sans-serif" font-weight="700" font-size="150" fill="#fff3dc" letter-spacing="4">YASH</text>
-    <text x="90" y="372" font-family="'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#ff6a1a" letter-spacing="6">AI ENGINEER  ?  BACKEND SYSTEMS  ?  AGENTS</text>
-    <text x="90" y="402" font-family="Arial, sans-serif" font-size="16" fill="#c9a98f" letter-spacing="2">FastAPI ? LangGraph ? RAG ? Kubernetes ? AWS</text>
-  </g>
+  <rect width="1200" height="400" fill="url(#vig)"/>
 
-  <!-- load flash -->
-  <rect width="1200" height="420" fill="#fff3dc" opacity="0"><animate attributeName="opacity" values="0.9;0" dur="0.7s" begin="0s" fill="freeze"/></rect>
+  <!-- wordmark -->
+  <g>
+    <text class="name" x="82" y="318">YASH</text>
+    <rect x="86" y="336" width="104" height="4" rx="2" fill="#ff7a2a"/>
+    <text class="sub" x="86" y="370">AI ENGINEER · BACKEND SYSTEMS · AGENTS</text>
+    <text class="tags" x="88" y="392">FastAPI · LangGraph · RAG · Kubernetes · AWS</text>
+  </g>
 </svg>

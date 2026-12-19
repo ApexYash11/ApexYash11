@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860" role="img" aria-labelledby="title desc">
   <title id="title">Projects</title>
-  <desc id="desc">A code-built orange-red scene with a diver-like figure in front of a white-hot flare, followed by six selected project names: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify.</desc>
+  <desc id="desc">A code-built orange-red cinematic scene: a silhouetted figure with arms spread in front of a white-hot flare, with six selected projects listed below: jasper, Argus, Claimwise, Parley, StockIQ and Wealthify.</desc>
   <defs>
     <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#160808"/>
@@ -20,18 +20,24 @@
       <stop offset=".58" stop-color="#f04c1c" stop-opacity=".45"/>
       <stop offset="1" stop-color="#6c130f" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#280d0b"/>
-      <stop offset=".5" stop-color="#0d0606"/>
-      <stop offset="1" stop-color="#020202"/>
+    <linearGradient id="figure" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#120604"/>
+      <stop offset=".7" stop-color="#080302"/>
+      <stop offset="1" stop-color="#050202"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#43100d"/>
       <stop offset=".5" stop-color="#ff6a1a"/>
       <stop offset="1" stop-color="#43100d"/>
     </linearGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0403" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#0a0403" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#0a0403" stop-opacity=".97"/>
+    </linearGradient>
     <filter id="blur18" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
     <filter id="blur6" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.5"/></filter>
     <pattern id="embers" width="96" height="82" patternUnits="userSpaceOnUse">
       <circle cx="12" cy="16" r="1.4" fill="#fff3dc" opacity=".38"/>
       <circle cx="58" cy="31" r=".9" fill="#ffb24e" opacity=".42"/>
@@ -47,7 +53,7 @@
 
   <!-- White-hot flare and the radiating light from the reference frame. -->
   <circle cx="600" cy="293" r="142" fill="url(#sun)" opacity=".92" filter="url(#blur6)"/>
-  <g fill="#fff3dc" opacity=".4">
+  <g fill="#fff3dc" opacity=".38">
     <path d="M574 293 L305 0 L545 300Z"/>
     <path d="M626 293 L895 0 L655 300Z"/>
     <path d="M594 287 L514 0 L585 291Z"/>
@@ -66,43 +72,62 @@
     <circle cx="378" cy="430" r="2"/><circle cx="817" cy="351" r="2"/>
   </g>
 
-  <!-- A code-built diver silhouette, centered like the supplied reference. -->
-  <g fill="url(#suit)" stroke="#561912" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M561 390 Q600 358 639 390 L673 530 Q649 586 600 597 Q551 586 527 530Z"/>
-    <path d="M555 407 Q495 420 432 482 L300 565 Q276 582 295 607 L321 635 Q340 650 359 631 L491 543 L559 493Z"/>
-    <path d="M645 407 Q705 420 768 482 L900 565 Q924 582 905 607 L879 635 Q860 650 841 631 L709 543 L641 493Z"/>
-    <path d="M558 567 L506 765 L572 778 L600 655 L628 778 L694 765 L642 567Z"/>
-    <circle cx="600" cy="330" r="58"/>
+  <!-- Silhouetted figure, arms spread, head thrown back into the flare. -->
+  <circle cx="600" cy="298" r="86" fill="url(#sun)" opacity=".95" filter="url(#blur6)"/>
+  <g stroke="url(#figure)" fill="none" stroke-linecap="round">
+    <path d="M568 520 L518 606 L490 700" stroke-width="44"/>
+    <path d="M632 520 L682 606 L710 700" stroke-width="44"/>
+    <path d="M524 360 Q470 380 436 404" stroke-width="34"/>
+    <path d="M436 404 Q400 426 362 448" stroke-width="26"/>
+    <path d="M676 360 Q730 380 764 404" stroke-width="34"/>
+    <path d="M764 404 Q800 426 838 448" stroke-width="26"/>
   </g>
-  <g fill="none" stroke="#e75b21" stroke-linecap="round">
-    <path d="M554 390 Q600 438 646 390" stroke-width="11" opacity=".72"/>
-    <path d="M536 515 Q600 544 664 515" stroke-width="10" opacity=".58"/>
-    <path d="M518 566 Q600 595 682 566" stroke-width="13" opacity=".76"/>
-    <path d="M517 584 L490 698 M683 584 L710 698" stroke-width="10" opacity=".44"/>
+  <g fill="url(#figure)">
+    <path d="M505 352 Q600 326 695 352 L666 500 Q600 520 534 500 Z"/>
+    <path d="M540 492 Q600 508 660 492 L666 566 Q600 584 534 566 Z"/>
+    <path d="M584 316 L616 316 L620 348 L580 348 Z"/>
+    <path d="M600 262 Q622 262 623 290 Q624 316 606 325 Q596 330 588 318 Q579 305 580 288 Q581 266 600 262 Z"/>
+    <circle cx="514" cy="362" r="21"/>
+    <circle cx="686" cy="362" r="21"/>
+    <circle cx="358" cy="452" r="15"/>
+    <circle cx="842" cy="452" r="15"/>
   </g>
-  <g fill="#0a0505" stroke="#8f2b18" stroke-width="5">
-    <circle cx="600" cy="330" r="72" fill="none" opacity=".7"/>
-    <path d="M565 320 Q600 296 635 320 L633 349 Q600 365 567 349Z"/>
-    <path d="M476 474 L529 447 L542 481 L494 511Z"/>
-    <path d="M724 474 L671 447 L658 481 L706 511Z"/>
-    <rect x="518" y="536" width="164" height="42" rx="8"/>
-    <rect x="532" y="544" width="27" height="27" rx="4" fill="#b84b20"/>
-    <rect x="641" y="544" width="27" height="27" rx="4" fill="#b84b20"/>
+  <!-- rim light along the edges facing the flare -->
+  <g fill="none" stroke="#ff8a3d" stroke-linecap="round" filter="url(#blur2)">
+    <path d="M582 268 Q600 258 618 268" stroke-width="4" opacity=".9"/>
+    <path d="M508 350 Q600 324 692 350" stroke-width="6" opacity=".55"/>
+    <path d="M526 366 Q474 386 440 408" stroke-width="4" opacity=".45"/>
+    <path d="M438 408 Q404 428 366 450" stroke-width="3.5" opacity=".38"/>
+    <path d="M674 366 Q726 386 760 408" stroke-width="4" opacity=".45"/>
+    <path d="M762 408 Q796 428 834 450" stroke-width="3.5" opacity=".38"/>
+    <path d="M542 496 Q600 512 658 496" stroke-width="3" opacity=".3"/>
+  </g>
+  <!-- kicked-up dust at the base -->
+  <g fill="#ffb27a" opacity=".22" filter="url(#blur6)">
+    <ellipse cx="430" cy="700" rx="120" ry="26"/>
+    <ellipse cx="780" cy="706" rx="140" ry="30"/>
+    <ellipse cx="600" cy="720" rx="210" ry="24"/>
   </g>
 
+  <!-- Bottom scrim keeps the credits readable over the art. -->
+  <rect x="0" y="540" width="1200" height="320" fill="url(#scrim)"/>
+
   <rect x="46" y="40" width="1108" height="774" rx="14" fill="none" stroke="#ff6a1a" stroke-opacity=".24"/>
+
   <g font-family="'Helvetica Neue', Arial, sans-serif">
-    <text x="72" y="106" fill="#fff3dc" font-family="Impact, 'Arial Narrow', sans-serif" font-size="96" letter-spacing="3">PROJECTS</text>
-    <g fill="#fff3dc" font-size="56" font-weight="800">
-      <text x="78" y="678">jasper</text>
-      <text x="640" y="678">Argus</text>
-      <text x="78" y="750">Claimwise</text>
-      <text x="640" y="750">Parley</text>
-      <text x="78" y="822">StockIQ</text>
-      <text x="640" y="822">Wealthify</text>
+    <text x="78" y="112" fill="#fff3dc" font-family="Impact, 'Arial Black', 'Arial Narrow', sans-serif" font-size="84" letter-spacing="3">PROJECTS</text>
+    <text x="80" y="146" fill="#ff7a2a" font-family="'Segoe UI', Arial, sans-serif" font-size="19" letter-spacing="6">SELECTED WORK</text>
+
+    <g fill="#fff3dc" font-size="40" font-weight="800" letter-spacing="2">
+      <text x="96" y="704">JASPER</text>
+      <text x="470" y="704">ARGUS</text>
+      <text x="844" y="704">CLAIMWISE</text>
+      <text x="96" y="778">PARLEY</text>
+      <text x="470" y="778">STOCKIQ</text>
+      <text x="844" y="778">WEALTHIFY</text>
     </g>
-    <g stroke="#ff6a1a" stroke-opacity=".5" stroke-width="2">
-      <path d="M78 646H520 M640 646H1082 M78 718H520 M640 718H1082 M78 790H520 M640 790H1082"/>
+    <g stroke="#ff6a1a" stroke-opacity=".4" stroke-width="2">
+      <path d="M96 666H420 M470 666H794 M844 666H1168 M96 740H420 M470 740H794 M844 740H1168"/>
     </g>
   </g>
 </svg>

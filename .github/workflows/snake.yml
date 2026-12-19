@@ -6,7 +6,13 @@ on:
   workflow_dispatch: # allows manual run
   push:
     branches:
-    - main # <--- CHANGED FROM master TO main
+    - main
+    paths:
+    - ".github/workflows/snake.yml" # only re-run when this workflow changes
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
 
 jobs:
   generate:

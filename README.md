@@ -43,7 +43,7 @@ Final-year B.Tech CS (Data Science) student at Manipal University Jaipur. I buil
 ## Projects
 
 <div align="center">
-<img src="assets/projects.svg?v=9a83d9" alt="Projects: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify" width="100%">
+<img src="assets/projects.svg?v=20261219" alt="Projects: jasper, Argus, Claimwise, Parley, StockIQ, and Wealthify" width="100%">
 </div>
 
 <details>
@@ -62,11 +62,13 @@ Final-year B.Tech CS (Data Science) student at Manipal University Jaipur. I buil
 
 ## Recently merged
 
-Merged into [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) this week (Dec 10 to 17, 2026):
+Merged into [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) this week (Dec 13 to 18, 2026):
 
+- `#11709` Codex: keep a usage-limit reset across sparse rate-limit updates
+- `#11695` Model catalog: keep ACP effort levels for the selected model
 - `#6468` Doctor: probe the spawn-resolved Codex binary, not the npm PATH shim
 - `#9357` Reviewer: launch workspace reviews in the PR checkout
-- `#11092` System install: resolve managed Windows junctions for ownership
 - `#11384` Session: give spawn fallback termination its own deadline
+- `#11092` System install: resolve managed Windows junctions for ownership
 
 <sub>The stats card refreshes every 6 hours via GitHub Actions.</sub>

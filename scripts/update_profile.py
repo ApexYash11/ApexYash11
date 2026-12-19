@@ -24,26 +24,26 @@ PANEL_CHARS = 72
 
 THEMES = {
     "dark": {
-        "background": "#0d1117",
-        "border": "#30363d",
-        "portrait": "#23F7DD",
-        "heading": "#23F7DD",
-        "key": "#d2a8ff",
-        "value": "#79c0ff",
-        "muted": "#3d444d",
-        "plus": "#3fb950",
-        "minus": "#f85149",
+        "background": "#140909",
+        "border": "#2a1210",
+        "portrait": "#ff6a1a",
+        "heading": "#ff8a3d",
+        "key": "#d8b49a",
+        "value": "#fff3dc",
+        "muted": "#5a2a1a",
+        "plus": "#ff8a3d",
+        "minus": "#b3241c",
     },
     "light": {
-        "background": "#ffffff",
-        "border": "#d0d7de",
-        "portrait": "#0a7d6e",
-        "heading": "#0a7d6e",
-        "key": "#8250df",
-        "value": "#0969da",
-        "muted": "#afb8c1",
-        "plus": "#1a7f37",
-        "minus": "#cf222e",
+        "background": "#fff8f0",
+        "border": "#f0d9c8",
+        "portrait": "#c2410c",
+        "heading": "#a82f0f",
+        "key": "#8a4b2a",
+        "value": "#3b1a10",
+        "muted": "#d9b8a4",
+        "plus": "#c2410c",
+        "minus": "#9f1239",
     },
 }
 
@@ -370,7 +370,7 @@ def portrait_markup() -> str:
 def render(stats: dict[str, object], theme_name: str) -> str:
     theme = THEMES[theme_name]
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1416 692" role="img" aria-labelledby="title desc">',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1416 692" width="1416" height="692" role="img" aria-labelledby="title desc">',
         '<title id="title">Yash Maheshwari — live developer profile</title>',
         '<desc id="desc">Terminal-inspired profile with abstract ASCII art and live GitHub activity.</desc>',
         '<style>',
@@ -440,18 +440,6 @@ def render(stats: dict[str, object], theme_name: str) -> str:
     )
     parts.append('</svg>')
     return "\n".join(parts) + "\n"
-
-
-def write_readme() -> None:
-    version = int(dt.datetime.now(dt.timezone.utc).timestamp())
-    (ROOT / "README.md").write_text(
-        "<picture>\n"
-        f'  <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg?v={version}">\n'
-        f'  <source media="(prefers-color-scheme: light)" srcset="assets/light_mode.svg?v={version}">\n'
-        f'  <img alt="Yash Maheshwari live developer profile" src="assets/dark_mode.svg?v={version}">\n'
-        "</picture>\n",
-        encoding="utf-8",
-    )
 
 
 def write_if_changed(path: Path, content: str) -> bool:
