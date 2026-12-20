@@ -29,9 +29,14 @@ Final-year B.Tech CS (Data Science) student at Manipal University Jaipur. I buil
 
 ## Stack
 
-- **Languages** - <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>Go</kbd>
-- **Frameworks** - <kbd>FastAPI</kbd> <kbd>LangGraph</kbd> <kbd>Next.js</kbd>
-- **Infrastructure** - <kbd>Kubernetes</kbd> <kbd>AWS</kbd>
+<sub>Languages, AI systems, product development, data work, and infrastructure</sub>
+
+- **Languages** - <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Go</kbd> <kbd>Java</kbd> <kbd>C</kbd> <kbd>SQL</kbd>
+- **AI & agents** - <kbd>LLMs</kbd> <kbd>RAG</kbd> <kbd>NLP</kbd> <kbd>LangChain</kbd> <kbd>LangGraph</kbd> <kbd>Jev</kbd> <kbd>OpenAI</kbd> <kbd>OpenRouter</kbd>
+- **ML & analytics** - <kbd>TensorFlow</kbd> <kbd>scikit-learn</kbd> <kbd>Pandas</kbd> <kbd>NumPy</kbd> <kbd>Statsmodels</kbd> <kbd>Matplotlib</kbd> <kbd>Power BI</kbd>
+- **APIs & apps** - <kbd>FastAPI</kbd> <kbd>Next.js</kbd> <kbd>React</kbd> <kbd>Streamlit</kbd> <kbd>Supabase</kbd> <kbd>Bun</kbd>
+- **Data & forecasting** - <kbd>SARIMAX</kbd> <kbd>yfinance</kbd> <kbd>SQLAlchemy</kbd> <kbd>SQLite</kbd>
+- **Infrastructure & tools** - <kbd>AWS</kbd> <kbd>Kubernetes</kbd> <kbd>Docker</kbd> <kbd>Git</kbd> <kbd>GitHub Apps</kbd> <kbd>MCP</kbd> <kbd>pytest</kbd> <kbd>VS Code</kbd>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
