@@ -19,6 +19,14 @@ Final-year B.Tech CS (Data Science) student at Manipal University Jaipur. I buil
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+## Contributions
+
+<img src="assets/stats.svg" alt="Contribution stats and streak" width="100%">
+
+<sub>Refreshed every 6 hours by GitHub Actions.</sub>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## Stack
 
 - **Languages** - <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>Go</kbd>
@@ -29,33 +37,42 @@ Final-year B.Tech CS (Data Science) student at Manipal University Jaipur. I buil
 
 ## Projects
 
-| Project | About |
-| :--- | :--- |
-| [**jasper**](https://github.com/ApexYash11/jasper) <br> <sub>Python</sub> | Autonomous financial research agent built on LangGraph, published on PyPI |
-| [**Argus**](https://github.com/ApexYash11/Argus) <br> <sub>TypeScript</sub> | Financial investigation CLI |
-| [**Claimwise**](https://github.com/ApexYash11/Claimwise) <br> <sub>JavaScript</sub> | RAG-based insurance document assistant |
-| [**Parley**](https://github.com/ApexYash11/Parley) <br> <sub>Python</sub> | Real-time sales negotiation copilot |
-| [**StockIQ**](https://github.com/ApexYash11/StockIQ) <br> <sub>Python</sub> | Probabilistic demand forecasting |
-| [**Wealthify**](https://github.com/ApexYash11/Wealthifyy) <br> <sub>TypeScript</sub> | AI finance manager |
+<sub>Eight repositories · what they do · the tools behind them</sub>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<table width="100%">
+<tbody>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ApexYash11/jasper">01 — jasper</a></h3><p><sub>JASPER FINANCE</sub></p><p>Terminal-native financial research: plan a question, fetch Alpha Vantage or yfinance data, reflect and retry, validate results, then return a confidence-scored report with an audit trail.</p><p><sub>Python · LangGraph · PyPI</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ApexYash11/Argus">02 — Argus</a></h3><p><sub>AI SPEND AUDITOR</sub></p><p>Ingests CSV and PDF exports, runs seven deterministic investigation agents, and produces evidence-chained findings that can be resolved or dismissed through feedback.</p><p><sub>TypeScript · Bun · SQLite</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ApexYash11/Claimwise">03 — Claimwise</a></h3><p><sub>INSURANCE POLICY ANALYSIS</sub></p><p>Upload and compare policies, surface coverage gaps, ask document-grounded questions, explore premium options, and track renewal alerts.</p><p><sub>Next.js · FastAPI · Supabase</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ApexYash11/Parley">04 — Parley</a></h3><p><sub>REAL-TIME NEGOTIATION COPILOT</sub></p><p>Routes Zoom, Meet, or Teams meeting audio into a second-screen overlay, with transcription configurable for Whisper or Deepgram.</p><p><sub>Python · FastAPI · Whisper · Deepgram</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ApexYash11/StockIQ">05 — StockIQ</a></h3><p><sub>D2C INVENTORY INTELLIGENCE</sub></p><p>Builds per-SKU SARIMAX forecasts at P10 / P50 / P90, supporting warehouse allocation, lead-time and MOQ reorder decisions, and COD return-to-origin risk.</p><p><sub>Python · SARIMAX · Probabilistic forecasting</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ApexYash11/Wealthifyy">06 — Wealthify</a></h3><p><sub>PERSONAL FINANCE</sub></p><p>Tracks expenses, budgets, and insights; machine learning supports transaction categorization and spending forecasts.</p><p><sub>Next.js · FastAPI · Supabase · XGBoost</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ApexYash11/Gatewise">07 — Gatewise</a></h3><p><sub>DECISION INFRASTRUCTURE</sub></p><p>Turns GitHub pull-request context into typed decisions and planned engineering actions. Policy, planning, and explicit action execution stay separate, with an audit trail.</p><p><sub>Python · GitHub webhooks · Audit log</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ApexYash11/ReviewMind">08 — ReviewMind</a></h3><p><sub>PRODUCT REVIEW ANALYZER</sub></p><p>Analyzes pasted or uploaded reviews for overall and aspect sentiment, recurring complaints, pros and cons, summaries, and grounded Q&amp;A.</p><p><sub>Python · Streamlit · NLP</sub></p>
+</td>
+</tr>
+</tbody>
+</table>
 
-## Recently merged
-
-Into [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), Dec 13 to 19, 2026:
-
-| PR | Change |
-| :--- | :--- |
-| [#11906](https://github.com/OrchestratorInc/agent-orchestrator/pull/11906) <br> <sub>Dec 19</sub> | Chat: attach clipboard images in side chat and keep the draft on image insert |
-| [#11709](https://github.com/OrchestratorInc/agent-orchestrator/pull/11709) <br> <sub>Dec 18</sub> | Codex: keep a usage-limit reset across sparse rate-limit updates |
-| [#11695](https://github.com/OrchestratorInc/agent-orchestrator/pull/11695) <br> <sub>Dec 18</sub> | Model catalog: keep ACP effort levels for the selected model |
-| [#6468](https://github.com/OrchestratorInc/agent-orchestrator/pull/6468) <br> <sub>Dec 16</sub> | Doctor: probe the spawn-resolved Codex binary, not the npm PATH shim |
-| [#9357](https://github.com/OrchestratorInc/agent-orchestrator/pull/9357) <br> <sub>Dec 16</sub> | Reviewer: launch workspace reviews in the PR checkout |
-| [#11384](https://github.com/OrchestratorInc/agent-orchestrator/pull/11384) <br> <sub>Dec 14</sub> | Session: give spawn fallback termination its own deadline |
-| [#11092](https://github.com/OrchestratorInc/agent-orchestrator/pull/11092) <br> <sub>Dec 13</sub> | System install: resolve managed Windows junctions for ownership |
-
-## Contributions
-
-<img src="assets/stats.svg" alt="Contribution stats and streak" width="100%">
-
-<sub>Refreshed every 6 hours by GitHub Actions.</sub>
