@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
-<title id="t">1,803 contributions, 24-day streak</title>
-<desc id="d">Contribution heatmap for @ApexYash11: 1,803 contributions in the last year, current streak 24 days, longest 119 days.</desc>
+<title id="t">1,760 contributions, 25-day streak</title>
+<desc id="d">Contribution heatmap for @ApexYash11: 1,760 contributions in the last year, current streak 25 days, longest 119 days.</desc>
 <style>
 .cap{font-family:'Helvetica Neue', Arial, sans-serif;font-size:25px;fill:#c9a98f}
 .meta{font-family:'Helvetica Neue', Arial, sans-serif;font-size:24px;fill:#b09380}
@@ -24,14 +24,14 @@
 <filter id="g" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="6"/></filter>
 </defs>
 <rect width="1200" height="500" rx="14" fill="#140909" stroke="#2a1210"/>
-<text x="52" y="176" font-family="Impact, 'Haettenschweiler', 'Anton', 'Arial Narrow', sans-serif" font-size="180" fill="#fff3dc" letter-spacing="2">1,803</text>
+<text x="52" y="176" font-family="Impact, 'Haettenschweiler', 'Anton', 'Arial Narrow', sans-serif" font-size="180" fill="#fff3dc" letter-spacing="2">1,760</text>
 <text class="cap" x="56" y="228">contributions in the last year</text>
-<text class="meta" x="56" y="266"><tspan class="strong">950</tspan> commits  <tspan class="strong">299</tspan> pull requests  <tspan class="strong">42</tspan> reviews  <tspan class="strong">6</tspan> stars</text>
-<text class="streak" x="700" y="128">24 days</text>
+<text class="meta" x="56" y="266"><tspan class="strong">940</tspan> commits  <tspan class="strong">300</tspan> pull requests  <tspan class="strong">42</tspan> reviews  <tspan class="strong">6</tspan> stars</text>
+<text class="streak" x="700" y="128">25 days</text>
 <text class="streak-label" x="702" y="166">current streak, longest 119</text>
 <rect x="702" y="190" width="480" height="12" rx="6" fill="#231210"/>
-<rect x="702" y="190" width="97" height="12" rx="6" fill="url(#bar)"><animate attributeName="width" from="0" to="97" dur="1.2s" begin="0.3s" fill="freeze"/></rect>
-<circle class="pulse" cx="799" cy="196" r="9" fill="#ff6a1a" filter="url(#g)" opacity="0"><animate attributeName="opacity" values="0;0.9;0.5;0.9" dur="1.6s" begin="1.4s" repeatCount="indefinite"/></circle>
+<rect x="702" y="190" width="101" height="12" rx="6" fill="url(#bar)"><animate attributeName="width" from="0" to="101" dur="1.2s" begin="0.3s" fill="freeze"/></rect>
+<circle class="pulse" cx="803" cy="196" r="9" fill="#ff6a1a" filter="url(#g)" opacity="0"><animate attributeName="opacity" values="0;0.9;0.5;0.9" dur="1.6s" begin="1.4s" repeatCount="indefinite"/></circle>
 <rect class="heat" x="32.5" y="298.0" width="17" height="17" rx="3" fill="#5a2a1a"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.00s" fill="freeze"/></rect>
 <rect class="heat" x="32.5" y="319.5" width="17" height="17" rx="3" fill="#5a2a1a"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.00s" fill="freeze"/></rect>
 <rect class="heat" x="32.5" y="341.0" width="17" height="17" rx="3" fill="#5a2a1a"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="0.00s" fill="freeze"/></rect>
@@ -397,7 +397,8 @@
 <rect class="heat" x="1129.0" y="405.5" width="17" height="17" rx="3" fill="#5a2a1a"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.28s" fill="freeze"/></rect>
 <rect class="heat" x="1129.0" y="427.0" width="17" height="17" rx="3" fill="#b3241c"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.28s" fill="freeze"/></rect>
 <rect class="heat" x="1150.5" y="298.0" width="17" height="17" rx="3" fill="#b3241c"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.30s" fill="freeze"/></rect>
-<text class="foot" x="56" y="474">@ApexYash11, updated 2026-12-20</text>
+<rect class="heat" x="1150.5" y="319.5" width="17" height="17" rx="3" fill="#5a2a1a"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="1.30s" fill="freeze"/></rect>
+<text class="foot" x="56" y="474">@ApexYash11, updated 2026-12-21</text>
 <text class="legend-label" x="836" y="482" text-anchor="end">less</text>
 <rect class="legend" x="900" y="468" width="17" height="17" rx="3" fill="#231210"/><rect class="legend" x="926" y="468" width="17" height="17" rx="3" fill="#5a2a1a"/><rect class="legend" x="952" y="468" width="17" height="17" rx="3" fill="#b3241c"/><rect class="legend" x="978" y="468" width="17" height="17" rx="3" fill="#ff6a1a"/><rect class="legend" x="1004" y="468" width="17" height="17" rx="3" fill="#fff3dc"/>
 <text class="legend-label" x="1040" y="482">more</text>
